@@ -47,8 +47,8 @@ constexpr uint32_t kHeadingTimeoutMs = 5000U;
 
 /* ============================ 发布（协�?v1�?============================ */
 constexpr uint8_t  kNodeId        = 1U;    /* 0..31，CAN base_id = 0x300 + id*0x10 */
-constexpr bool     kPublishCan    = false;
-constexpr bool     kPublishUart   = false;
+constexpr bool     kPublishCan    = true;
+constexpr bool     kPublishUart   = true;
 constexpr uint32_t kPublishPeriodMs = 1U;   /* 1 kHz 采集周期 */
 constexpr uint32_t kSampleStaleMs    = 20U; /* 任一路没有新样本时的失效期限 */
 
@@ -72,7 +72,7 @@ constexpr bool     kCanLoopbackSelfTest = false;
 constexpr uint16_t kCapTaskStackWords        = 256U;
 constexpr uint16_t kInsTaskStackWords        = 768U;
 constexpr uint16_t kPublisherTaskStackWords  = 384U;
-constexpr uint32_t kCpuMhz = 200U;         /* DWT 周期 �?微秒换算 */
+constexpr uint32_t kCpuMhz = 170U;         /* DWT 周期 �?微秒换算 */
 
 /* 板级绑定（片选）�?imu_capture.cpp，因为需�?CubeMX �?GPIO 类型�?*/
 

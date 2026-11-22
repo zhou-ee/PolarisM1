@@ -7,7 +7,7 @@
  *   main() while(1) → imu_module_poll():
  *     ① s_cap_due（最高优先级）──▶ capture_once() ──▶ DMA 采出样本（或陈旧超期）置位 s_algo_due
  *     ② s_algo_due              ──▶ 先清零再 fuse_once() ──▶ 产出新快照时置位 s_pub_due
- *     ③ s_pub_due               ──▶ publish_once()（当前留空占位）
+ *     ③ s_pub_due               ──▶ publisher::publish_once()（非阻塞提交 CAN / UART DMA）
  */
 
 #include "imu_module.h"
@@ -15,6 +15,7 @@
 #include "imu_capture.h"
 #include "imu_config.h"
 #include "imu_fusion.h"
+#include "imu_publisher.h"
 #include "main.h"
 #include "pyro_core_def.h"
 
@@ -31,11 +32,6 @@ volatile bool s_algo_due       = false;
 bool          s_pub_due        = false;
 uint32_t      s_tick_div       = 0U;
 uint32_t      s_last_algo_tick = 0U;
-
-void publish_once()
-{
-    /* 发布占位：待后续根据 Flash 余量接入裸 HAL FDCAN / 裸 LL USART DMA 发送。 */
-}
 
 int start_ins()
 {
@@ -79,6 +75,13 @@ extern "C" int imu_module_init(void)
             imu_module_init_result = ret;
             return ret;
         }
+    }
+
+    const pyro::status_t pub = publisher::init();
+    if (pub != pyro::PYRO_OK && pub != pyro::PYRO_ALREADY_INIT)
+    {
+        imu_module_init_result = -4;
+        return imu_module_init_result;
     }
 
     imu_service_heap_free_min = 0U;
@@ -133,6 +136,6 @@ extern "C" void imu_module_poll(void)
     else if (s_pub_due)
     {
         s_pub_due = false;
-        publish_once();
+        publisher::publish_once();
     }
 }
