@@ -1,0 +1,1256 @@
+Archive member included to satisfy reference by file (symbol)
+
+third_party/CMSIS-DSP/Source/libCMSISDSP.a(QuaternionMathFunctions.c.obj)
+                              PYRo/CMakeFiles/PYRo.dir/Algorithm/VQF/pyro_algo_vqf_eskf.cpp.obj (symbol from plugin) (arm_quaternion_normalize_f32)
+E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_atan2.o)
+                              PYRo/CMakeFiles/PYRo.dir/Algorithm/VQF/pyro_algo_vqf_eskf.cpp.obj (symbol from plugin) (atan2f)
+E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_exp.o)
+                              PYRo/CMakeFiles/PYRo.dir/Algorithm/VQF/pyro_algo_vqf_eskf.cpp.obj (symbol from plugin) (expf)
+E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_sqrt.o)
+                              PYRo/CMakeFiles/PYRo.dir/Algorithm/Matrix/pyro_algo_matrix.cpp.obj (symbol from plugin) (sqrtf)
+E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_cos.o)
+                              PYRo/CMakeFiles/PYRo.dir/Algorithm/VQF/pyro_algo_vqf_eskf.cpp.obj (symbol from plugin) (cosf)
+E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_sin.o)
+                              PYRo/CMakeFiles/PYRo.dir/Algorithm/VQF/pyro_algo_vqf_eskf.cpp.obj (symbol from plugin) (sinf)
+E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_finite.o)
+                              E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_exp.o) (finitef)
+E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_sqrt.o)
+                              E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_sqrt.o) (__ieee754_sqrtf)
+E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_cos.o)
+                              E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_cos.o) (__kernel_cosf)
+E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_sin.o)
+                              E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_cos.o) (__kernel_sinf)
+E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_atan2.o)
+                              E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_atan2.o) (__ieee754_atan2f)
+E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_exp.o)
+                              E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_exp.o) (__ieee754_expf)
+E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_rem_pio2.o)
+                              E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_cos.o) (__ieee754_rem_pio2f)
+E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_atan.o)
+                              E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_atan2.o) (atanf)
+E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_fabs.o)
+                              E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_atan2.o) (fabsf)
+E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-math_errf.o)
+                              E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_exp.o) (__math_uflowf)
+E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_rem_pio2.o)
+                              E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_rem_pio2.o) (__kernel_rem_pio2f)
+E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_scalbn.o)
+                              E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_rem_pio2.o) (scalbnf)
+E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_floor.o)
+                              E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_rem_pio2.o) (floorf)
+E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-exit.o)
+                              E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o (exit)
+E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-findfp.o)
+                              E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-exit.o) (__stdio_exit_handler)
+E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-fwalk.o)
+                              E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-findfp.o) (_fwalk_sglue)
+E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-stdio.o)
+                              E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-findfp.o) (__sread)
+E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-memset.o)
+                              E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o (memset)
+E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-closer.o)
+                              E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-stdio.o) (_close_r)
+E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-reent.o)
+                              E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-closer.o) (errno)
+E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-impure.o)
+                              E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-reent.o) (_impure_ptr)
+E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-lseekr.o)
+                              E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-stdio.o) (_lseek_r)
+E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-readr.o)
+                              E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-stdio.o) (_read_r)
+E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-writer.o)
+                              E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-stdio.o) (_write_r)
+E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-errno.o)
+                              E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_exp.o) (__errno)
+E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-init.o)
+                              E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o (__libc_init_array)
+E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-lock.o)
+                              E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-findfp.o) (__retarget_lock_init_recursive)
+E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-freer.o)
+                              E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-reent.o) (_free_r)
+E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mallocr.o)
+                              E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-findfp.o) (_malloc_r)
+E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mlock.o)
+                              E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-freer.o) (__malloc_lock)
+E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-fflush.o)
+                              E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-findfp.o) (_fflush_r)
+E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-sbrkr.o)
+                              E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mallocr.o) (_sbrk_r)
+E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-memmove.o)
+                              C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o (memmove)
+E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-memcpy-stub.o)
+                              C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o (memcpy)
+
+Discarded input sections
+
+ .text          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crti.o
+ .data          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crti.o
+ .bss           0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crti.o
+ .text          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .data          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .bss           0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .rodata.all_implied_fbits
+                0x00000000       0x24 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .data.__dso_handle
+                0x00000000        0x4 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .text          0x00000000       0x7c E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+ .data          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+ .bss           0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+ .ARM.extab     0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+ .ARM.exidx     0x00000000       0x10 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+ .debug_line_str
+                0x00000000       0xf4 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+ .ARM.attributes
+                0x00000000       0x20 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+ .text          0x00000000        0x0 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .data          0x00000000        0x0 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss           0x00000000        0x0 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._Z11mount_applyPf12imu_direct_t.constprop.0
+                0x00000000        0x2 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._sbrk    0x00000000       0x3c C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._exit    0x00000000        0xc C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._read    0x00000000       0x1c C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._write   0x00000000       0x1c C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._close   0x00000000        0x6 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._lseek   0x00000000        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss.__sbrk_heap_end
+                0x00000000        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text          0x00000000       0x14 CMakeFiles/IMU_K6U6_LL.dir/CubeMX/startup_stm32g431xx.s.obj
+ .data          0x00000000        0x0 CMakeFiles/IMU_K6U6_LL.dir/CubeMX/startup_stm32g431xx.s.obj
+ .bss           0x00000000        0x0 CMakeFiles/IMU_K6U6_LL.dir/CubeMX/startup_stm32g431xx.s.obj
+ .text          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_atan2.o)
+ .data          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_atan2.o)
+ .bss           0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_atan2.o)
+ .text          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_exp.o)
+ .data          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_exp.o)
+ .bss           0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_exp.o)
+ .text          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_sqrt.o)
+ .data          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_sqrt.o)
+ .bss           0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_sqrt.o)
+ .text.sqrtf    0x00000000       0x50 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_sqrt.o)
+ .debug_frame   0x00000000       0x48 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_sqrt.o)
+ .ARM.attributes
+                0x00000000       0x34 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_sqrt.o)
+ .text          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_cos.o)
+ .data          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_cos.o)
+ .bss           0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_cos.o)
+ .text          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_sin.o)
+ .data          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_sin.o)
+ .bss           0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_sin.o)
+ .text          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_finite.o)
+ .data          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_finite.o)
+ .bss           0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_finite.o)
+ .text          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_sqrt.o)
+ .data          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_sqrt.o)
+ .bss           0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_sqrt.o)
+ .text.__ieee754_sqrtf
+                0x00000000        0x8 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_sqrt.o)
+ .debug_frame   0x00000000       0x20 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_sqrt.o)
+ .ARM.attributes
+                0x00000000       0x34 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_sqrt.o)
+ .text          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_cos.o)
+ .data          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_cos.o)
+ .bss           0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_cos.o)
+ .text          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_sin.o)
+ .data          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_sin.o)
+ .bss           0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_sin.o)
+ .text          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_atan2.o)
+ .data          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_atan2.o)
+ .bss           0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_atan2.o)
+ .text          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_exp.o)
+ .data          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_exp.o)
+ .bss           0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_exp.o)
+ .text          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_rem_pio2.o)
+ .data          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_rem_pio2.o)
+ .bss           0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_rem_pio2.o)
+ .text          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_atan.o)
+ .data          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_atan.o)
+ .bss           0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_atan.o)
+ .text          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_fabs.o)
+ .data          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_fabs.o)
+ .bss           0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_fabs.o)
+ .text          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-math_errf.o)
+ .data          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-math_errf.o)
+ .bss           0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-math_errf.o)
+ .text.__math_divzerof
+                0x00000000       0x24 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-math_errf.o)
+ .text.__math_invalidf
+                0x00000000       0x20 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-math_errf.o)
+ .text          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_rem_pio2.o)
+ .data          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_rem_pio2.o)
+ .bss           0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_rem_pio2.o)
+ .text          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_scalbn.o)
+ .data          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_scalbn.o)
+ .bss           0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_scalbn.o)
+ .text          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_floor.o)
+ .data          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_floor.o)
+ .bss           0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_floor.o)
+ .text          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-exit.o)
+ .data          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-exit.o)
+ .bss           0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-exit.o)
+ .text.exit     0x00000000       0x24 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-exit.o)
+ .debug_frame   0x00000000       0x28 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-exit.o)
+ .ARM.attributes
+                0x00000000       0x34 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-exit.o)
+ .text          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-findfp.o)
+ .data          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-findfp.o)
+ .bss           0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-findfp.o)
+ .text.std      0x00000000       0x6c E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-findfp.o)
+ .text.stdio_exit_handler
+                0x00000000       0x18 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-findfp.o)
+ .text.cleanup_stdio
+                0x00000000       0x40 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-findfp.o)
+ .text.__fp_lock
+                0x00000000       0x18 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-findfp.o)
+ .text.__fp_unlock
+                0x00000000       0x18 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-findfp.o)
+ .text.global_stdio_init.part.0
+                0x00000000       0x40 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-findfp.o)
+ .text.__sfp_lock_acquire
+                0x00000000        0xc E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-findfp.o)
+ .text.__sfp_lock_release
+                0x00000000        0xc E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-findfp.o)
+ .text.__sfp    0x00000000       0xa4 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-findfp.o)
+ .text.__sinit  0x00000000       0x30 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-findfp.o)
+ .text.__fp_lock_all
+                0x00000000       0x1c E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-findfp.o)
+ .text.__fp_unlock_all
+                0x00000000       0x1c E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-findfp.o)
+ .data.__sglue  0x00000000        0xc E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-findfp.o)
+ .bss.__stdio_exit_handler
+                0x00000000        0x4 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-findfp.o)
+ .text          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-fwalk.o)
+ .data          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-fwalk.o)
+ .bss           0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-fwalk.o)
+ .text._fwalk_sglue
+                0x00000000       0x3a E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-fwalk.o)
+ .debug_frame   0x00000000       0x34 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-fwalk.o)
+ .ARM.attributes
+                0x00000000       0x34 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-fwalk.o)
+ .text          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-stdio.o)
+ .data          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-stdio.o)
+ .bss           0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-stdio.o)
+ .text.__sread  0x00000000       0x22 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-stdio.o)
+ .text.__seofread
+                0x00000000        0x4 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-stdio.o)
+ .text.__swrite
+                0x00000000       0x38 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-stdio.o)
+ .text.__sseek  0x00000000       0x26 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-stdio.o)
+ .text.__sclose
+                0x00000000        0x8 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-stdio.o)
+ .debug_frame   0x00000000       0x88 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-stdio.o)
+ .ARM.attributes
+                0x00000000       0x34 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-stdio.o)
+ .text          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-memset.o)
+ .data          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-memset.o)
+ .bss           0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-memset.o)
+ .text          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-closer.o)
+ .data          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-closer.o)
+ .bss           0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-closer.o)
+ .text._close_r
+                0x00000000       0x20 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-closer.o)
+ .debug_frame   0x00000000       0x2c E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-closer.o)
+ .ARM.attributes
+                0x00000000       0x34 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-closer.o)
+ .text          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-reent.o)
+ .data          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-reent.o)
+ .bss           0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-reent.o)
+ .text._reclaim_reent
+                0x00000000       0xbc E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-reent.o)
+ .bss.errno     0x00000000        0x4 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-reent.o)
+ .debug_frame   0x00000000       0x38 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-reent.o)
+ .ARM.attributes
+                0x00000000       0x34 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-reent.o)
+ .text          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-impure.o)
+ .data          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-impure.o)
+ .bss           0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-impure.o)
+ .text          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-lseekr.o)
+ .data          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-lseekr.o)
+ .bss           0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-lseekr.o)
+ .text._lseek_r
+                0x00000000       0x24 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-lseekr.o)
+ .debug_frame   0x00000000       0x2c E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-lseekr.o)
+ .ARM.attributes
+                0x00000000       0x34 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-lseekr.o)
+ .text          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-readr.o)
+ .data          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-readr.o)
+ .bss           0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-readr.o)
+ .text._read_r  0x00000000       0x24 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-readr.o)
+ .debug_frame   0x00000000       0x2c E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-readr.o)
+ .ARM.attributes
+                0x00000000       0x34 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-readr.o)
+ .text          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-writer.o)
+ .data          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-writer.o)
+ .bss           0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-writer.o)
+ .text._write_r
+                0x00000000       0x24 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-writer.o)
+ .debug_frame   0x00000000       0x2c E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-writer.o)
+ .ARM.attributes
+                0x00000000       0x34 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-writer.o)
+ .text          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-errno.o)
+ .data          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-errno.o)
+ .bss           0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-errno.o)
+ .text          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-init.o)
+ .data          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-init.o)
+ .bss           0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-init.o)
+ .text          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-lock.o)
+ .data          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-lock.o)
+ .bss           0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_init
+                0x00000000        0x2 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_init_recursive
+                0x00000000        0x2 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_close
+                0x00000000        0x2 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_close_recursive
+                0x00000000        0x2 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_acquire
+                0x00000000        0x2 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_acquire_recursive
+                0x00000000        0x2 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_try_acquire
+                0x00000000        0x4 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_try_acquire_recursive
+                0x00000000        0x4 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_release
+                0x00000000        0x2 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_release_recursive
+                0x00000000        0x2 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-lock.o)
+ .bss.__lock___arc4random_mutex
+                0x00000000        0x1 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-lock.o)
+ .bss.__lock___dd_hash_mutex
+                0x00000000        0x1 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-lock.o)
+ .bss.__lock___tz_mutex
+                0x00000000        0x1 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-lock.o)
+ .bss.__lock___env_recursive_mutex
+                0x00000000        0x1 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-lock.o)
+ .bss.__lock___malloc_recursive_mutex
+                0x00000000        0x1 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-lock.o)
+ .bss.__lock___at_quick_exit_mutex
+                0x00000000        0x1 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-lock.o)
+ .bss.__lock___atexit_recursive_mutex
+                0x00000000        0x1 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-lock.o)
+ .bss.__lock___sfp_recursive_mutex
+                0x00000000        0x1 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-lock.o)
+ .debug_frame   0x00000000       0xb0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-lock.o)
+ .ARM.attributes
+                0x00000000       0x34 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-lock.o)
+ .text          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-freer.o)
+ .data          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-freer.o)
+ .bss           0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-freer.o)
+ .text._free_r  0x00000000       0x98 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-freer.o)
+ .debug_frame   0x00000000       0x38 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-freer.o)
+ .ARM.attributes
+                0x00000000       0x34 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-freer.o)
+ .text          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mallocr.o)
+ .data          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mallocr.o)
+ .bss           0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mallocr.o)
+ .text.sbrk_aligned
+                0x00000000       0x44 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mallocr.o)
+ .text._malloc_r
+                0x00000000       0xf8 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mallocr.o)
+ .bss.__malloc_sbrk_start
+                0x00000000        0x4 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mallocr.o)
+ .bss.__malloc_free_list
+                0x00000000        0x4 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mallocr.o)
+ .debug_frame   0x00000000       0x50 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mallocr.o)
+ .ARM.attributes
+                0x00000000       0x34 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mallocr.o)
+ .text          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mlock.o)
+ .data          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mlock.o)
+ .bss           0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mlock.o)
+ .text.__malloc_lock
+                0x00000000        0xc E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mlock.o)
+ .text.__malloc_unlock
+                0x00000000        0xc E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mlock.o)
+ .debug_frame   0x00000000       0x30 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mlock.o)
+ .ARM.attributes
+                0x00000000       0x34 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mlock.o)
+ .text          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-fflush.o)
+ .data          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-fflush.o)
+ .bss           0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-fflush.o)
+ .text.__sflush_r
+                0x00000000      0x100 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-fflush.o)
+ .text._fflush_r
+                0x00000000       0x50 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-fflush.o)
+ .text.fflush   0x00000000       0x28 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-fflush.o)
+ .debug_frame   0x00000000       0x5c E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-fflush.o)
+ .ARM.attributes
+                0x00000000       0x34 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-fflush.o)
+ .text          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-sbrkr.o)
+ .data          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-sbrkr.o)
+ .bss           0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-sbrkr.o)
+ .text._sbrk_r  0x00000000       0x20 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-sbrkr.o)
+ .debug_frame   0x00000000       0x2c E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-sbrkr.o)
+ .ARM.attributes
+                0x00000000       0x34 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-sbrkr.o)
+ .text          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-memmove.o)
+ .data          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-memmove.o)
+ .bss           0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-memmove.o)
+ .text          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-memcpy-stub.o)
+ .data          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-memcpy-stub.o)
+ .bss           0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-memcpy-stub.o)
+ .text          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtend.o
+ .data          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtend.o
+ .bss           0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtend.o
+ .rodata.all_implied_fbits
+                0x00000000       0x24 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtend.o
+ .eh_frame      0x00000000        0x4 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtend.o
+ .text          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtn.o
+ .data          0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtn.o
+ .bss           0x00000000        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtn.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+RAM              0x20000000         0x00008000         xrw
+FLASH            0x08000000         0x00008000         xr
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crti.o
+LOAD E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+LOAD E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+LOAD CubeMX/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32g4xx.c.obj
+LOAD C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+LOAD CubeMX/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_ll_utils.c.obj
+LOAD CubeMX/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_ll_exti.c.obj
+LOAD CubeMX/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_ll_gpio.c.obj
+LOAD CubeMX/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_ll_dma.c.obj
+LOAD CubeMX/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_fdcan.c.obj
+LOAD CubeMX/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_ll_rcc.c.obj
+LOAD CubeMX/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal.c.obj
+LOAD CubeMX/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_rcc.c.obj
+LOAD CubeMX/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_rcc_ex.c.obj
+LOAD CubeMX/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash.c.obj
+LOAD CubeMX/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash_ex.c.obj
+LOAD CubeMX/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash_ramfunc.c.obj
+LOAD CubeMX/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_gpio.c.obj
+LOAD CubeMX/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_exti.c.obj
+LOAD CubeMX/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_dma.c.obj
+LOAD CubeMX/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_dma_ex.c.obj
+LOAD CubeMX/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_pwr.c.obj
+LOAD CubeMX/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_pwr_ex.c.obj
+LOAD CubeMX/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_cortex.c.obj
+LOAD CubeMX/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_ll_spi.c.obj
+LOAD CubeMX/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_ll_tim.c.obj
+LOAD CubeMX/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_ll_usart.c.obj
+LOAD PYRo/CMakeFiles/PYRo.dir/Core/Memory/pyro_core_mem.cpp.obj
+LOAD PYRo/CMakeFiles/PYRo.dir/Peripheral/DWT/pyro_dwt_drv.cpp.obj
+LOAD PYRo/CMakeFiles/PYRo.dir/Algorithm/Matrix/pyro_algo_matrix.cpp.obj
+LOAD PYRo/CMakeFiles/PYRo.dir/Algorithm/VQF/pyro_algo_vqf_eskf.cpp.obj
+LOAD PYRo/CMakeFiles/PYRo.dir/Component/IMU/imu_base_drv.cpp.obj
+LOAD PYRo/CMakeFiles/PYRo.dir/Component/IMU/lsm6dsv16x/lsm6dsv16x_drv.cpp.obj
+LOAD PYRo/CMakeFiles/PYRo.dir/Device/lsm6dsv16x/lsm6dsv16x_middleware.cpp.obj
+LOAD Module/CMakeFiles/IMUProduct.dir/Application/imu_module.cpp.obj
+LOAD Module/CMakeFiles/IMUProduct.dir/IMU/imu_capture.cpp.obj
+LOAD Module/CMakeFiles/IMUProduct.dir/IMU/imu_fusion.cpp.obj
+LOAD CMakeFiles/IMU_K6U6_LL.dir/CubeMX/Core/Src/main.c.obj
+LOAD CMakeFiles/IMU_K6U6_LL.dir/CubeMX/Core/Src/gpio.c.obj
+LOAD CMakeFiles/IMU_K6U6_LL.dir/CubeMX/Core/Src/dma.c.obj
+LOAD CMakeFiles/IMU_K6U6_LL.dir/CubeMX/Core/Src/fdcan.c.obj
+LOAD CMakeFiles/IMU_K6U6_LL.dir/CubeMX/Core/Src/spi.c.obj
+LOAD CMakeFiles/IMU_K6U6_LL.dir/CubeMX/Core/Src/tim.c.obj
+LOAD CMakeFiles/IMU_K6U6_LL.dir/CubeMX/Core/Src/usart.c.obj
+LOAD CMakeFiles/IMU_K6U6_LL.dir/CubeMX/Core/Src/stm32g4xx_it.c.obj
+LOAD CMakeFiles/IMU_K6U6_LL.dir/CubeMX/Core/Src/stm32g4xx_hal_msp.c.obj
+LOAD CMakeFiles/IMU_K6U6_LL.dir/CubeMX/Core/Src/sysmem.c.obj
+LOAD CMakeFiles/IMU_K6U6_LL.dir/CubeMX/Core/Src/syscalls.c.obj
+LOAD CMakeFiles/IMU_K6U6_LL.dir/CubeMX/startup_stm32g431xx.s.obj
+LOAD third_party/CMSIS-DSP/Source/libCMSISDSP.a
+LOAD third_party/CMSIS-DSP/Source/libCMSISDSP.a
+LOAD E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libstdc++_nano.a
+LOAD E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a
+START GROUP
+LOAD E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard\libgcc.a
+LOAD E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a
+END GROUP
+START GROUP
+LOAD E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard\libgcc.a
+LOAD E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a
+END GROUP
+LOAD E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtend.o
+LOAD E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtn.o
+                0x20008000                        _estack = (ORIGIN (RAM) + LENGTH (RAM))
+                0x20007c00                        _sstack = (_estack - _Min_Stack_Size)
+                0x00000200                        _Min_Heap_Size = 0x200
+                0x00000400                        _Min_Stack_Size = 0x400
+
+.isr_vector     0x08000000      0x1d8
+                0x08000000                        . = ALIGN (0x4)
+ *(.isr_vector)
+ .isr_vector    0x08000000      0x1d8 CMakeFiles/IMU_K6U6_LL.dir/CubeMX/startup_stm32g431xx.s.obj
+                0x08000000                g_pfnVectors
+                0x080001d8                        . = ALIGN (0x4)
+
+.text           0x080001d8     0x7488
+                0x080001d8                        . = ALIGN (0x4)
+ *(.text)
+ *(.text*)
+ .text.deregister_tm_clones
+                0x080001d8       0x1c E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .text.register_tm_clones
+                0x080001f4       0x24 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .text.__do_global_dtors_aux
+                0x08000218       0x28 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .text.frame_dummy
+                0x08000240       0x24 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .text.RCC_GetSystemClockFreq
+                0x08000264       0x58 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text.__NVIC_GetPriorityGrouping.lto_priv.0
+                0x080002bc       0x10 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text.NVIC_EncodePriority.constprop.0
+                0x080002cc       0x22 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ *fill*         0x080002ee        0x2 
+ .text.HAL_InitTick.constprop.0
+                0x080002f0       0x4c C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._ZN4pyro6matrix12_GLOBAL__N_1L5validENS0_12const_view_tE
+                0x0800033c       0x36 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._ZN4pyro6matrix12_GLOBAL__N_1L8overlapsENS0_12const_view_tES2_
+                0x08000372       0x36 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._ZN4pyro6matrix12_GLOBAL__N_1L11elementwiseENS0_12const_view_tES2_NS0_6view_tEb
+                0x080003a8       0xea C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._ZN4pyro6matrix12_GLOBAL__N_1L10triangularENS0_12const_view_tES2_NS0_6view_tEb
+                0x08000492      0x14a C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._ZN4pyro6matrix8multiplyENS0_12const_view_tES1_NS0_6view_tE
+                0x080005dc      0x104 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._ZN4pyro6matrix9transposeENS0_12const_view_tENS0_6view_tE
+                0x080006e0       0xa6 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._ZN4pyro12_GLOBAL__N_1L8multiplyERKNS_8matrix_tILj4ELj1EEES4_
+                0x08000786       0x66 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._ZN4pyro12_GLOBAL__N_1L6rotateERKNS_8matrix_tILj4ELj1EEERKNS1_ILj3ELj1EEE
+                0x080007ec       0x6a C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._ZN4pyro10vqf_eskf_t10_get_blockERKNS_8matrix_tILj6ELj6EEEjjRNS1_ILj3ELj3EEE
+                0x08000856       0x28 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._ZN4pyro10vqf_eskf_t10_set_blockERNS_8matrix_tILj6ELj6EEEjjRKNS1_ILj3ELj3EEE
+                0x0800087e       0x28 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._ZN4pyro10vqf_eskf_t14_load_p_blocksEv
+                0x080008a6       0x62 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._ZN4pyro17butterworth_lpf_tILj3EE5resetEv
+                0x08000908       0x22 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._ZN4pyro10vqf_eskf_t11_reject_accEv
+                0x0800092a       0x2c C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ *fill*         0x08000956        0x2 
+ .text._ZN4pyro17butterworth_lpf_tILj3EE9configureEf.isra.0
+                0x08000958       0x50 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._ZNK15sample_stream_tI13gyro_sample_tE9availableEv
+                0x080009a8       0x14 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._ZNK15sample_stream_tI12acc_sample_tE9availableEv
+                0x080009bc       0x14 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._ZNK4pyro8matrix_tILj3ELj1EEmiERKS1_
+                0x080009d0       0x58 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._ZNK4pyro8matrix_tILj3ELj1EEdvEf
+                0x08000a28       0x54 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._ZNK4pyro4kf_tILj6ELj3ELb0EE18_finish_covarianceERNS_8matrix_tILj6ELj6EEE
+                0x08000a7c       0x72 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._ZN4pyro4kf_tILj6ELj3ELb0EE5resetERKNS_8matrix_tILj6ELj1EEERKNS2_ILj6ELj6EEE
+                0x08000aee       0x86 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._ZN4pyro10vqf_eskf_t5resetERKNS_8matrix_tILj3ELj1EEEf
+                0x08000b74      0x110 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._ZN15sample_stream_tI12acc_sample_tE7releaseEt
+                0x08000c84       0x20 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._ZN15sample_stream_tI13gyro_sample_tE7releaseEt
+                0x08000ca4       0x20 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._ZN12lsm6dsv16x_t8read_regEhPh
+                0x08000cc4        0xe C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._ZN12lsm6dsv16x_t9write_regEhh
+                0x08000cd2       0x16 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._ZN16lsm6dsv16x_drv_t11acc_reserveEv
+                0x08000ce8       0x48 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._ZN16lsm6dsv16x_drv_t12gyro_reserveEv
+                0x08000d30       0x48 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._ZN16lsm6dsv16x_drv_tD2Ev
+                0x08000d78        0x2 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._ZN16lsm6dsv16x_drv_tD0Ev
+                0x08000d7a        0x2 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._ZN16lsm6dsv16x_drv_t4readEv
+                0x08000d7c      0x49c C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._ZN12_GLOBAL__N_1L11xl_odr_codeEtRh.constprop.0
+                0x08001218       0x70 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text.LL_DMA_DisableChannel.constprop.0
+                0x08001288       0x1c C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text.LL_SPI_ClearFlag_OVR.constprop.0
+                0x080012a4       0x18 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._ZN16lsm6dsv16x_spi_t11ll_spi_txrxEPKhPhtm.constprop.0
+                0x080012bc       0x8c C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._ZN16lsm6dsv16x_spi_t8stop_dmaEv
+                0x08001348       0x48 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._ZN16lsm6dsv16x_spi_t9start_dmaEPKhPht
+                0x08001390       0xcc C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._ZN16lsm6dsv16x_spi_t17read_regs_requestEht
+                0x0800145c       0x46 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._ZN16lsm6dsv16x_spi_t17read_regs_collectEPht
+                0x080014a2       0x32 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._ZN16lsm6dsv16x_spi_t8wait_dmaEm
+                0x080014d4       0x74 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._ZN16lsm6dsv16x_spi_t9read_regsEhPht
+                0x08001548       0x8a C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._ZN16lsm6dsv16x_spi_t9read_fifoEPhttRt
+                0x080015d2       0xd4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._ZN16lsm6dsv16x_spi_t10write_regsEhPht
+                0x080016a6       0x48 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._ZN16lsm6dsv16x_spi_tD2Ev
+                0x080016ee        0x2 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._ZN16lsm6dsv16x_spi_tD0Ev
+                0x080016f0        0x2 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ *fill*         0x080016f2        0x2 
+ .text._ZN10imu_module7capture16release_consumedEtt
+                0x080016f4       0x28 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text.LL_AHB2_GRP1_EnableClock.lto_priv.0
+                0x0800171c       0x1c C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text.arm_quaternion2rotation_f32.constprop.0
+                0x08001738       0xb2 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text.LL_GPIO_Init.constprop.0.isra.0
+                0x080017ea      0x106 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._ZN4pyro12_GLOBAL__N_1L4normERKNS_8matrix_tILj3ELj1EEE
+                0x080018f0       0x1e C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._ZN4pyro12_GLOBAL__N_1L10normalizedERKNS_8matrix_tILj4ELj1EEE
+                0x0800190e       0x3a C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._ZNK4pyro10vqf_eskf_t9get_stateERNS0_7state_tE
+                0x08001948      0x124 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._ZN10imu_module6fusion12_GLOBAL__N_1L12reset_fusionERN4pyro10vqf_eskf_t7state_tENS1_14reset_reason_tE
+                0x08001a6c       0xac C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._ZN16lsm6dsv16x_drv_t4initEv
+                0x08001b18      0x41c C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._ZN4pyro12_GLOBAL__N_1L13rotation_stepERKNS_8matrix_tILj3ELj1EEEPfS5_
+                0x08001f34       0xe4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._ZN4pyro10vqf_eskf_t22_compute_left_jacobianERKNS_8matrix_tILj3ELj1EEE
+                0x08002018      0x198 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._ZN4pyro12_GLOBAL__N_1L17inclination_errorERKNS_8matrix_tILj3ELj1EEE
+                0x080021b0       0x90 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._ZN4pyro10vqf_eskf_t8_correctERKNS_8matrix_tILj3ELj1EEERKNS1_ILj3ELj6EEERKNS1_ILj3ELj3EEEb
+                0x08002240     0x132c C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._ZN4pyro17butterworth_lpf_tILj3EE7processEPKfPff.isra.0
+                0x0800356c      0x188 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._ZN10imu_module6fusion12_GLOBAL__N_1L16publish_snapshotERKN4pyro10vqf_eskf_t7state_tE
+                0x080036f4      0x450 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text._ZN10imu_module6fusion12_GLOBAL__N_1L13process_batchEv
+                0x08003b44     0x10cc C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .text.SystemInit
+                0x08004c10       0x14 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+                0x08004c10                SystemInit
+ .text.startup.main
+                0x08004c24     0x1414 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+                0x08004c24                main
+ .text.NMI_Handler
+                0x08006038        0x2 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+                0x08006038                NMI_Handler
+ .text.HardFault_Handler
+                0x0800603a        0x2 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+                0x0800603a                HardFault_Handler
+ .text.MemManage_Handler
+                0x0800603c        0x2 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+                0x0800603c                MemManage_Handler
+ .text.BusFault_Handler
+                0x0800603e        0x2 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+                0x0800603e                BusFault_Handler
+ .text.UsageFault_Handler
+                0x08006040        0x2 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+                0x08006040                UsageFault_Handler
+ .text.SVC_Handler
+                0x08006042        0x2 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+                0x08006042                SVC_Handler
+ .text.DebugMon_Handler
+                0x08006044        0x2 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+                0x08006044                DebugMon_Handler
+ .text.PendSV_Handler
+                0x08006046        0x2 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+                0x08006046                PendSV_Handler
+ .text.SysTick_Handler
+                0x08006048       0x10 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+                0x08006048                SysTick_Handler
+ .text.DMA1_Channel1_IRQHandler
+                0x08006058       0x98 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+                0x08006058                DMA1_Channel1_IRQHandler
+ .text.DMA1_Channel2_IRQHandler
+                0x080060f0       0x60 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+                0x080060f0                DMA1_Channel2_IRQHandler
+ .text.DMA1_Channel3_IRQHandler
+                0x08006150        0x2 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+                0x08006150                DMA1_Channel3_IRQHandler
+ .text.DMA1_Channel4_IRQHandler
+                0x08006152        0x2 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+                0x08006152                DMA1_Channel4_IRQHandler
+ .text.FDCAN1_IT0_IRQHandler
+                0x08006154       0xec C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+                0x08006154                FDCAN1_IT0_IRQHandler
+ .text.FDCAN1_IT1_IRQHandler
+                0x08006240        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+                0x08006240                FDCAN1_IT1_IRQHandler
+ .text.SPI1_IRQHandler
+                0x08006244        0x2 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+                0x08006244                SPI1_IRQHandler
+ .text.USART1_IRQHandler
+                0x08006246        0x2 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+                0x08006246                USART1_IRQHandler
+ .text.TIM6_DAC_IRQHandler
+                0x08006248       0x3c C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+                0x08006248                TIM6_DAC_IRQHandler
+ .text.Reset_Handler
+                0x08006284       0x50 CMakeFiles/IMU_K6U6_LL.dir/CubeMX/startup_stm32g431xx.s.obj
+                0x08006284                Reset_Handler
+ .text.Default_Handler
+                0x080062d4        0x2 CMakeFiles/IMU_K6U6_LL.dir/CubeMX/startup_stm32g431xx.s.obj
+                0x080062d4                RTC_Alarm_IRQHandler
+                0x080062d4                EXTI2_IRQHandler
+                0x080062d4                TIM8_TRG_COM_IRQHandler
+                0x080062d4                TIM8_CC_IRQHandler
+                0x080062d4                TIM1_CC_IRQHandler
+                0x080062d4                USB_HP_IRQHandler
+                0x080062d4                CORDIC_IRQHandler
+                0x080062d4                EXTI3_IRQHandler
+                0x080062d4                I2C3_ER_IRQHandler
+                0x080062d4                EXTI0_IRQHandler
+                0x080062d4                I2C2_EV_IRQHandler
+                0x080062d4                FPU_IRQHandler
+                0x080062d4                TIM1_UP_TIM16_IRQHandler
+                0x080062d4                ADC1_2_IRQHandler
+                0x080062d4                TIM8_UP_IRQHandler
+                0x080062d4                DMA2_Channel2_IRQHandler
+                0x080062d4                USART3_IRQHandler
+                0x080062d4                TIM4_IRQHandler
+                0x080062d4                DMA2_Channel1_IRQHandler
+                0x080062d4                I2C1_EV_IRQHandler
+                0x080062d4                DMA1_Channel6_IRQHandler
+                0x080062d4                UART4_IRQHandler
+                0x080062d4                DMA2_Channel4_IRQHandler
+                0x080062d4                TIM3_IRQHandler
+                0x080062d4                RCC_IRQHandler
+                0x080062d4                Default_Handler
+                0x080062d4                RTC_TAMP_LSECSS_IRQHandler
+                0x080062d4                FMAC_IRQHandler
+                0x080062d4                EXTI15_10_IRQHandler
+                0x080062d4                TIM7_IRQHandler
+                0x080062d4                UCPD1_IRQHandler
+                0x080062d4                I2C3_EV_IRQHandler
+                0x080062d4                EXTI9_5_IRQHandler
+                0x080062d4                RTC_WKUP_IRQHandler
+                0x080062d4                PVD_PVM_IRQHandler
+                0x080062d4                SPI2_IRQHandler
+                0x080062d4                DMA2_Channel5_IRQHandler
+                0x080062d4                CRS_IRQHandler
+                0x080062d4                DMA1_Channel5_IRQHandler
+                0x080062d4                USB_LP_IRQHandler
+                0x080062d4                EXTI4_IRQHandler
+                0x080062d4                RNG_IRQHandler
+                0x080062d4                TIM1_TRG_COM_TIM17_IRQHandler
+                0x080062d4                WWDG_IRQHandler
+                0x080062d4                LPUART1_IRQHandler
+                0x080062d4                DMA2_Channel6_IRQHandler
+                0x080062d4                TIM2_IRQHandler
+                0x080062d4                COMP1_2_3_IRQHandler
+                0x080062d4                EXTI1_IRQHandler
+                0x080062d4                USART2_IRQHandler
+                0x080062d4                I2C2_ER_IRQHandler
+                0x080062d4                TIM8_BRK_IRQHandler
+                0x080062d4                FLASH_IRQHandler
+                0x080062d4                SPI3_IRQHandler
+                0x080062d4                I2C1_ER_IRQHandler
+                0x080062d4                LPTIM1_IRQHandler
+                0x080062d4                DMAMUX_OVR_IRQHandler
+                0x080062d4                USBWakeUp_IRQHandler
+                0x080062d4                SAI1_IRQHandler
+                0x080062d4                DMA2_Channel3_IRQHandler
+                0x080062d4                COMP4_IRQHandler
+                0x080062d4                TIM1_BRK_TIM15_IRQHandler
+ *fill*         0x080062d6        0x2 
+ .text.atan2f   0x080062d8        0x4 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_atan2.o)
+                0x080062d8                atan2f
+ .text.expf     0x080062dc       0x78 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_exp.o)
+                0x080062dc                expf
+ .text.cosf     0x08006354       0x70 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_cos.o)
+                0x08006354                cosf
+ .text.sinf     0x080063c4       0x74 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_sin.o)
+                0x080063c4                sinf
+ .text.finitef  0x08006438       0x14 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_finite.o)
+                0x08006438                finitef
+ .text.__kernel_cosf
+                0x0800644c      0x104 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_cos.o)
+                0x0800644c                __kernel_cosf
+ .text.__kernel_sinf
+                0x08006550       0x90 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_sin.o)
+                0x08006550                __kernel_sinf
+ .text.__ieee754_atan2f
+                0x080065e0      0x144 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_atan2.o)
+                0x080065e0                __ieee754_atan2f
+ .text.__ieee754_expf
+                0x08006724      0x1e8 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_exp.o)
+                0x08006724                __ieee754_expf
+ .text.__ieee754_rem_pio2f
+                0x0800690c      0x26c E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_rem_pio2.o)
+                0x0800690c                __ieee754_rem_pio2f
+ .text.atanf    0x08006b78      0x1b8 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_atan.o)
+                0x08006b78                atanf
+ .text.fabsf    0x08006d30       0x10 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_fabs.o)
+                0x08006d30                fabsf
+ .text.with_errnof
+                0x08006d40       0x18 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-math_errf.o)
+ .text.xflowf   0x08006d58       0x20 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-math_errf.o)
+ .text.__math_uflowf
+                0x08006d78        0xc E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-math_errf.o)
+                0x08006d78                __math_uflowf
+ .text.__math_oflowf
+                0x08006d84        0xc E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-math_errf.o)
+                0x08006d84                __math_oflowf
+ .text.__kernel_rem_pio2f
+                0x08006d90      0x694 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_rem_pio2.o)
+                0x08006d90                __kernel_rem_pio2f
+ .text.scalbnf  0x08007424       0xdc E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_scalbn.o)
+                0x08007424                scalbnf
+ .text.floorf   0x08007500       0x94 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_floor.o)
+                0x08007500                floorf
+ .text.memset   0x08007594       0x10 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-memset.o)
+                0x08007594                memset
+ .text.__errno  0x080075a4        0xc E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-errno.o)
+                0x080075a4                __errno
+ .text.__libc_init_array
+                0x080075b0       0x48 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-init.o)
+                0x080075b0                __libc_init_array
+ .text.memmove  0x080075f8       0x32 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-memmove.o)
+                0x080075f8                memmove
+ .text.memcpy   0x0800762a       0x1c E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-memcpy-stub.o)
+                0x0800762a                memcpy
+ *(.glue_7)
+ .glue_7        0x08007646        0x0 linker stubs
+ *(.glue_7t)
+ .glue_7t       0x08007646        0x0 linker stubs
+ *(.eh_frame)
+ *fill*         0x08007646        0x2 
+ .eh_frame      0x08007648        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ *(.init)
+ .init          0x08007648        0x4 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crti.o
+                0x08007648                _init
+ .init          0x0800764c        0x8 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtn.o
+ *(.fini)
+ .fini          0x08007654        0x4 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crti.o
+                0x08007654                _fini
+ .fini          0x08007658        0x8 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtn.o
+                0x08007660                        . = ALIGN (0x4)
+                0x08007660                        _etext = .
+
+.vfp11_veneer   0x08007660        0x0
+ .vfp11_veneer  0x08007660        0x0 linker stubs
+
+.v4_bx          0x08007660        0x0
+ .v4_bx         0x08007660        0x0 linker stubs
+
+.iplt           0x08007660        0x0
+ .iplt          0x08007660        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+
+.rodata         0x08007660      0x4dc
+                0x08007660                        . = ALIGN (0x4)
+ *(.rodata)
+ .rodata        0x08007660       0x5c C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ *(.rodata*)
+ .rodata.AHBPrescTable
+                0x080076bc       0x10 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .rodata.APBPrescTable
+                0x080076cc        0x8 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .rodata._ZTV16lsm6dsv16x_spi_t
+                0x080076d4       0x28 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .rodata.CHANNEL_OFFSET_TAB.lto_priv.0
+                0x080076fc        0x6 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ *fill*         0x08007702        0x2 
+ .rodata._ZTV16lsm6dsv16x_drv_t
+                0x08007704       0x18 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .rodata.CSWTCH.7
+                0x0800771c        0xc E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_atan2.o)
+ .rodata.CSWTCH.6
+                0x08007728        0xc E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_atan2.o)
+ .rodata.ln2LO  0x08007734        0x8 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_exp.o)
+ .rodata.ln2HI  0x0800773c        0x8 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_exp.o)
+ .rodata.halF   0x08007744        0x8 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_exp.o)
+ .rodata.npio2_hw
+                0x0800774c       0x80 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_rem_pio2.o)
+ .rodata.two_over_pi
+                0x080077cc      0x318 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_rem_pio2.o)
+ .rodata.atanlo
+                0x08007ae4       0x10 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_atan.o)
+ .rodata.atanhi
+                0x08007af4       0x10 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_atan.o)
+ .rodata.PIo2   0x08007b04       0x2c E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_rem_pio2.o)
+ .rodata.init_jk
+                0x08007b30        0xc E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_rem_pio2.o)
+                0x08007b3c                        . = ALIGN (0x4)
+
+.ARM.extab      0x08007b3c        0x0
+                0x08007b3c                        . = ALIGN (0x4)
+ *(.ARM.extab* .gnu.linkonce.armextab.*)
+                0x08007b3c                        . = ALIGN (0x4)
+
+.ARM            0x08007b3c        0x0
+                0x08007b3c                        . = ALIGN (0x4)
+                0x08007b3c                        __exidx_start = .
+ *(.ARM.exidx*)
+                0x08007b3c                        __exidx_end = .
+                0x08007b3c                        . = ALIGN (0x4)
+
+.preinit_array  0x08007b3c        0x0
+                0x08007b3c                        . = ALIGN (0x4)
+                0x08007b3c                        PROVIDE (__preinit_array_start = .)
+ *(.preinit_array*)
+                0x08007b3c                        PROVIDE (__preinit_array_end = .)
+                0x08007b3c                        . = ALIGN (0x4)
+
+.init_array     0x08007b3c        0x4
+                0x08007b3c                        . = ALIGN (0x4)
+                0x08007b3c                        PROVIDE (__init_array_start = .)
+ *(SORT_BY_NAME(.init_array.*))
+ *(.init_array*)
+ .init_array    0x08007b3c        0x4 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+                0x08007b40                        PROVIDE (__init_array_end = .)
+                0x08007b40                        . = ALIGN (0x4)
+
+.fini_array     0x08007b40        0x4
+                0x08007b40                        . = ALIGN (0x4)
+                [!provide]                        PROVIDE (__fini_array_start = .)
+ *(SORT_BY_NAME(.fini_array.*))
+ *(.fini_array*)
+ .fini_array    0x08007b40        0x4 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+                [!provide]                        PROVIDE (__fini_array_end = .)
+                0x08007b44                        . = ALIGN (0x4)
+                0x08007b44                        _sidata = LOADADDR (.data)
+
+.rel.dyn        0x08007b44        0x0
+ .rel.iplt      0x08007b44        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+
+.data           0x20000000       0xb0 load address 0x08007b44
+                0x20000000                        . = ALIGN (0x4)
+                0x20000000                        _sdata = .
+ *(.data)
+ *(.data*)
+ .data.imu_service_init_result
+                0x20000000        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .data.imu_module_init_result
+                0x20000004        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .data._ZZN10imu_module7capture4dataEvE7s_empty
+                0x20000008       0x40 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .data.imu_service_quat_norm
+                0x20000048        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .data.imu_service_quat
+                0x2000004c       0x10 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .data.SystemCoreClock
+                0x2000005c        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .data._impure_ptr
+                0x20000060        0x4 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-impure.o)
+                0x20000060                _impure_ptr
+ .data._impure_data
+                0x20000064       0x4c E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-impure.o)
+                0x20000064                _impure_data
+ *(.RamFunc)
+ *(.RamFunc*)
+                0x200000b0                        . = ALIGN (0x4)
+
+.tm_clone_table
+                0x200000b0        0x0 load address 0x08007bf4
+ .tm_clone_table
+                0x200000b0        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .tm_clone_table
+                0x200000b0        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtend.o
+
+.igot.plt       0x200000b0        0x0 load address 0x08007bf4
+ .igot.plt      0x200000b0        0x0 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+
+.tdata          0x200000b0        0x0 load address 0x08007bf4
+ *(.tdata .tdata.* .gnu.linkonce.td.*)
+                0x200000b0                        . = ALIGN (0x4)
+                0x200000b0                        _edata = .
+                [!provide]                        PROVIDE (__data_end = .)
+                [!provide]                        PROVIDE (__tdata_end = .)
+                [!provide]                        PROVIDE (__tdata_start = ADDR (.tdata))
+                [!provide]                        PROVIDE (__tdata_size = (__tdata_end - __tdata_start))
+                [!provide]                        PROVIDE (__data_start = ADDR (.data))
+                [!provide]                        PROVIDE (__data_size = (__data_end - __data_start))
+                [!provide]                        PROVIDE (__tdata_source = LOADADDR (.tdata))
+                [!provide]                        PROVIDE (__tdata_source_end = (LOADADDR (.tdata) + SIZEOF (.tdata)))
+                [!provide]                        PROVIDE (__tdata_source_size = (__tdata_source_end - __tdata_source))
+                [!provide]                        PROVIDE (__data_source = LOADADDR (.data))
+                [!provide]                        PROVIDE (__data_source_end = __tdata_source_end)
+                [!provide]                        PROVIDE (__data_source_size = (__data_source_end - __data_source))
+
+.tbss           0x200000b0        0x0 load address 0x08007bf4
+                0x200000b0                        _sbss = .
+                0x200000b0                        __bss_start__ = _sbss
+ *(.tbss .tbss.*)
+                0x200000b0                        . = ALIGN (0x4)
+                [!provide]                        PROVIDE (__tbss_end = .)
+                [!provide]                        PROVIDE (__tbss_start = ADDR (.tbss))
+                [!provide]                        PROVIDE (__tbss_size = (__tbss_end - __tbss_start))
+                [!provide]                        PROVIDE (__tbss_offset = (ADDR (.tbss) - ADDR (.tdata)))
+                [!provide]                        PROVIDE (__tls_base = __tdata_start)
+                [!provide]                        PROVIDE (__tls_end = __tbss_end)
+                [!provide]                        PROVIDE (__tls_size = (__tls_end - __tls_base))
+                [!provide]                        PROVIDE (__tls_align = MAX (ALIGNOF (.tdata), ALIGNOF (.tbss)))
+                [!provide]                        PROVIDE (__tls_size_align = (((__tls_size + __tls_align) - 0x1) & ~ ((__tls_align - 0x1))))
+                [!provide]                        PROVIDE (__arm32_tls_tcb_offset = MAX (0x8, __tls_align))
+                [!provide]                        PROVIDE (__arm64_tls_tcb_offset = MAX (0x10, __tls_align))
+
+.bss            0x200000b0     0x1c64 load address 0x08007bf4
+ *(.bss)
+ *(.bss*)
+ .bss.completed.1
+                0x200000b0        0x1 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ *fill*         0x200000b1        0x3 
+ .bss.object.0  0x200000b4       0x18 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .bss.hfdcan1   0x200000cc       0x64 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss.imu_service_heap_free_min
+                0x20000130        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss._ZN10imu_module7capture12_GLOBAL__N_1L13s_imu_storageE
+                0x20000134      0x96c C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss._ZN10imu_module7capture12_GLOBAL__N_1L13s_bus_storageE
+                0x20000aa0      0x424 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss._ZN10imu_module7capture12_GLOBAL__N_1L5s_busE
+                0x20000ec4        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss._ZN10imu_module6fusion12_GLOBAL__N_1L13s_vqf_storageE
+                0x20000ec8      0xb60 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss._ZN10imu_module12_GLOBAL__N_1L10s_tick_divE
+                0x20001a28        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss.imu_service_cap_stack_free
+                0x20001a2c        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss.imu_service_cap_us_avg
+                0x20001a30        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss.imu_service_cap_us_max
+                0x20001a34        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss._ZN10imu_module7capture12_GLOBAL__N_1L13s_cap_next_1sE
+                0x20001a38        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss.imu_service_cap_rounds
+                0x20001a3c        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss._ZN10imu_module7capture12_GLOBAL__N_1L9s_cap_winE
+                0x20001a40        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss._ZN10imu_module7capture12_GLOBAL__N_1L12s_cap_us_sumE
+                0x20001a44        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss._ZN10imu_module7capture12_GLOBAL__N_1L12s_cap_us_maxE
+                0x20001a48        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss.imu_service_read_ok
+                0x20001a4c        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss.imu_service_ins_stack_free
+                0x20001a50        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss.imu_service_loop_us_avg
+                0x20001a54        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss.imu_service_vqf_us_avg
+                0x20001a58        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss.imu_service_vqf_us_max
+                0x20001a5c        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss._ZN10imu_module6fusion12_GLOBAL__N_1L14s_algo_next_1sE
+                0x20001a60        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss._ZN10imu_module6fusion12_GLOBAL__N_1L10s_loop_cntE
+                0x20001a64        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss._ZN10imu_module6fusion12_GLOBAL__N_1L10s_loop_sumE
+                0x20001a68        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss.imu_service_algo_rounds
+                0x20001a6c        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss._ZN10imu_module12_GLOBAL__N_1L9s_pub_dueE
+                0x20001a70        0x1 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ *fill*         0x20001a71        0x3 
+ .bss._ZN10imu_module12_GLOBAL__N_1L16s_last_algo_tickE
+                0x20001a74        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss._ZN10imu_module12_GLOBAL__N_1L10s_algo_dueE
+                0x20001a78        0x1 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss._ZN10imu_module12_GLOBAL__N_1L9s_cap_dueE
+                0x20001a79        0x1 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss._ZN10imu_module12_GLOBAL__N_1L13s_ins_startedE
+                0x20001a7a        0x1 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ *fill*         0x20001a7b        0x1 
+ .bss.imu_service_vqf_warn
+                0x20001a7c        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss.imu_service_vqf_consumed
+                0x20001a80        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss._ZN10imu_module6fusion12_GLOBAL__N_1L11s_win_roundE
+                0x20001a84        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss._ZN10imu_module6fusion12_GLOBAL__N_1L8s_us_sumE
+                0x20001a88        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss._ZN10imu_module6fusion12_GLOBAL__N_1L8s_us_maxE
+                0x20001a8c        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss._ZN10imu_module6fusion12_GLOBAL__N_1L7s_m_invE
+                0x20001a90       0x10 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss.imu_service_acc_nis
+                0x20001aa0        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss.imu_service_acc_confidence
+                0x20001aa4        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss.imu_service_heading_quality
+                0x20001aa8        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss.imu_service_heading_zeroed
+                0x20001aac        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss.imu_service_rest_acc_lp
+                0x20001ab0        0xc C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss.imu_service_rest_gyr_lp
+                0x20001abc        0xc C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss.imu_service_rest_t
+                0x20001ac8        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss.imu_service_rest
+                0x20001acc        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss.imu_service_yaw
+                0x20001ad0        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss.imu_service_pitch
+                0x20001ad4        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss.imu_service_roll
+                0x20001ad8        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss.imu_service_bias_rps
+                0x20001adc        0xc C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss.imu_service_gyro_rps
+                0x20001ae8        0xc C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss.imu_service_accel_mps2
+                0x20001af4        0xc C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss.imu_service_invalid_frames
+                0x20001b00        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss.imu_service_snapshot_valid
+                0x20001b04        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss._ZN10imu_module6fusion12_GLOBAL__N_1L10s_snapshotE
+                0x20001b08       0x58 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss._ZN10imu_module6fusion12_GLOBAL__N_1L14s_snapshot_seqE
+                0x20001b60        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss._ZN10imu_module6fusion12_GLOBAL__N_1L16s_publish_paramsE
+                0x20001b64        0x6 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ *fill*         0x20001b6a        0x2 
+ .bss._ZN10imu_module6fusion12_GLOBAL__N_1L10s_sequenceE
+                0x20001b6c        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss.imu_service_acc_rejected
+                0x20001b70        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss.imu_service_vqf_err
+                0x20001b74        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss.imu_service_vqf_status
+                0x20001b78        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss.imu_service_vqf_ready
+                0x20001b7c        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss._ZN10imu_module6fusion12_GLOBAL__N_1L5s_vqfE
+                0x20001b80        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss._ZN10imu_module6fusion12_GLOBAL__N_1L17s_heading_startedE
+                0x20001b84        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss._ZN10imu_module6fusion12_GLOBAL__N_1L9s_headingE
+                0x20001b88        0x8 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss._ZN10imu_module6fusion12_GLOBAL__N_1L6s_gyroE
+                0x20001b90       0x18 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss._ZN10imu_module6fusion12_GLOBAL__N_1L5s_accE
+                0x20001ba8       0x18 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss.imu_service_reset_reason
+                0x20001bc0        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss.imu_service_vqf_resets
+                0x20001bc4        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss._ZN10imu_module7capture12_GLOBAL__N_1L5s_imuE
+                0x20001bc8        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss._ZN12_GLOBAL__N_1L11s_dma_ownerE
+                0x20001bcc        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss.uwTick    0x20001bd0        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss._ZN4pyro17butterworth_lpf_tILj3EE18coeff_recalc_countE
+                0x20001bd4        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss._ZN4pyro10vqf_eskf_t9err_stageE
+                0x20001bd8        0x4 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .bss.__sf      0x20001bdc      0x138 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-findfp.o)
+                0x20001bdc                __sf
+ *(COMMON)
+                0x20001d14                        . = ALIGN (0x4)
+                0x20001d14                        _ebss = .
+                0x20001d14                        __bss_end__ = _ebss
+                [!provide]                        PROVIDE (__bss_end = .)
+                [!provide]                        PROVIDE (__non_tls_bss_start = ADDR (.bss))
+                [!provide]                        PROVIDE (__bss_start = __tbss_start)
+                [!provide]                        PROVIDE (__bss_size = (__bss_end - __bss_start))
+
+._user_heap_stack
+                0x20001d14      0x604 load address 0x08007bf4
+                0x20001d18                        . = ALIGN (0x8)
+ *fill*         0x20001d14        0x4 
+                [!provide]                        PROVIDE (end = .)
+                0x20001d18                        PROVIDE (_end = .)
+                0x20001f18                        . = (. + _Min_Heap_Size)
+ *fill*         0x20001d18      0x200 
+                0x20002318                        . = (. + _Min_Stack_Size)
+ *fill*         0x20001f18      0x400 
+                0x20002318                        . = ALIGN (0x8)
+
+/DISCARD/
+ libc.a:*(*)
+ libm.a:*(*)
+ libgcc.a:*(*)
+OUTPUT(IMU_K6U6_LL.elf elf32-littlearm)
+LOAD linker stubs
+
+.ARM.attributes
+                0x00000000       0x30
+ .ARM.attributes
+                0x00000000       0x22 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crti.o
+ .ARM.attributes
+                0x00000022       0x34 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .ARM.attributes
+                0x00000056       0x32 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+ .ARM.attributes
+                0x00000088       0x21 CMakeFiles/IMU_K6U6_LL.dir/CubeMX/startup_stm32g431xx.s.obj
+ .ARM.attributes
+                0x000000a9       0x34 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_atan2.o)
+ .ARM.attributes
+                0x000000dd       0x34 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_exp.o)
+ .ARM.attributes
+                0x00000111       0x34 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_cos.o)
+ .ARM.attributes
+                0x00000145       0x34 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_sin.o)
+ .ARM.attributes
+                0x00000179       0x34 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_finite.o)
+ .ARM.attributes
+                0x000001ad       0x34 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_cos.o)
+ .ARM.attributes
+                0x000001e1       0x34 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_sin.o)
+ .ARM.attributes
+                0x00000215       0x34 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_atan2.o)
+ .ARM.attributes
+                0x00000249       0x34 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_exp.o)
+ .ARM.attributes
+                0x0000027d       0x34 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_rem_pio2.o)
+ .ARM.attributes
+                0x000002b1       0x34 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_atan.o)
+ .ARM.attributes
+                0x000002e5       0x34 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_fabs.o)
+ .ARM.attributes
+                0x00000319       0x34 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-math_errf.o)
+ .ARM.attributes
+                0x0000034d       0x34 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_rem_pio2.o)
+ .ARM.attributes
+                0x00000381       0x34 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_scalbn.o)
+ .ARM.attributes
+                0x000003b5       0x34 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_floor.o)
+ .ARM.attributes
+                0x000003e9       0x34 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-findfp.o)
+ .ARM.attributes
+                0x0000041d       0x34 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-memset.o)
+ .ARM.attributes
+                0x00000451       0x34 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-impure.o)
+ .ARM.attributes
+                0x00000485       0x34 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-errno.o)
+ .ARM.attributes
+                0x000004b9       0x34 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-init.o)
+ .ARM.attributes
+                0x000004ed       0x34 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-memmove.o)
+ .ARM.attributes
+                0x00000521       0x34 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-memcpy-stub.o)
+ .ARM.attributes
+                0x00000555       0x34 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtend.o
+ .ARM.attributes
+                0x00000589       0x22 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtn.o
+
+.comment        0x00000000       0x46
+ .comment       0x00000000       0x46 C:\Users\zhou_\AppData\Local\Temp\ccmQb5AH.ltrans0.ltrans.o
+                                 0x47 (size before relaxing)
+
+.debug_frame    0x00000000      0x550
+ .debug_frame   0x00000000       0x20 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_atan2.o)
+ .debug_frame   0x00000020       0x44 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_exp.o)
+ .debug_frame   0x00000064       0x34 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_cos.o)
+ .debug_frame   0x00000098       0x34 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_sin.o)
+ .debug_frame   0x000000cc       0x20 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_finite.o)
+ .debug_frame   0x000000ec       0x20 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_cos.o)
+ .debug_frame   0x0000010c       0x20 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_sin.o)
+ .debug_frame   0x0000012c       0x44 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_atan2.o)
+ .debug_frame   0x00000170       0x20 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_exp.o)
+ .debug_frame   0x00000190       0x38 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_rem_pio2.o)
+ .debug_frame   0x000001c8       0x4c E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_atan.o)
+ .debug_frame   0x00000214       0x20 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_fabs.o)
+ .debug_frame   0x00000234       0x80 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-math_errf.o)
+ .debug_frame   0x000002b4       0x5c E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_rem_pio2.o)
+ .debug_frame   0x00000310       0x20 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_scalbn.o)
+ .debug_frame   0x00000330       0x20 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_floor.o)
+ .debug_frame   0x00000350      0x144 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-findfp.o)
+ .debug_frame   0x00000494       0x20 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-memset.o)
+ .debug_frame   0x000004b4       0x20 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-errno.o)
+ .debug_frame   0x000004d4       0x2c E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-init.o)
+ .debug_frame   0x00000500       0x28 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-memmove.o)
+ .debug_frame   0x00000528       0x28 E:/Software/Develop/Embeded/Arm-GCC/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-memcpy-stub.o)

@@ -1,0 +1,151 @@
+/**
+ * @file    imu_capture.cpp
+ * @brief   采集侧实现：器件总线绑定 + read() 一拍 + 采样统计。
+ *
+ * 本文件是【唯一】持有硬件对象的地方：换芯片/换板只改这里的三个常量。
+ * 采集输出器件坐标系的物理量，不感知装配方向与融合算法。
+ */
+
+#include "imu_capture.h"
+
+#include <new> /* placement new：init 中在静态 .bss 存储区按需构造总线/器件对象 */
+
+#include "imu_config.h"
+#include "lsm6dsv16x_drv.h"
+#include "main.h"
+#include "pyro_dwt_drv.h"
+
+/* ======================= 调试观测变量 =======================
+ * 必须放全局作用域（extern "C"），否则 ELF 里的 C 链接裸名字与调试器
+ * 按命名空间查找的名字对不上，gdb 会报 Missing ELF symbol。 */
+extern "C" {
+volatile int32_t  imu_service_init_result      = 1;
+volatile uint32_t imu_service_read_ok          = 0U;
+volatile uint32_t imu_service_cap_rounds       = 0U;
+volatile uint32_t imu_service_cap_us_max       = 0U;
+volatile uint32_t imu_service_cap_us_avg       = 0U;
+volatile uint32_t imu_service_cap_stack_free   = 0U;
+volatile uint32_t imu_service_heap_free_min    = 0U;
+}
+
+namespace imu_module
+{
+namespace capture
+{
+namespace
+{
+
+/* ======================= 板级绑定与总线装配 =======================
+ * 换芯片/换板只改这几行。片选由产品装配层绑定（本板为 PB0，CubeMX 初值高）。
+ *
+ * 【为什么用指针 + init 中创建，而不是文件作用域对象】
+ * 程序启动顺序是：
+ *   .bss 清零 → __libc_init_array（C++ 静态构造）→ main()
+ *     → HAL_Init → MX_GPIO_Init → MX_DMA_Init → MX_SPI1_Init → osKernelStart
+ * 若把这些对象写成文件作用域变量，它们会在 __libc_init_array 阶段构造——
+ * 那时 hspi1 尚未初始化、FreeRTOS 堆也未经过任何初始化，而 spi_drv_t 的
+ * 构造函数会调用 xSemaphoreCreateBinary()。当前能工作只是因为 heap_4 的堆
+ * 恰好是 .bss 里的静态数组、不需要额外初始化，这是运气而非保证。
+ *
+ * 因此改为：全局指针 + 在 capture::init() 中按需 new。
+ * 此时 main() 已跑完外设初始化、调度器已启动，构造是安全的。
+ *
+ * 【一主多从】s_spi_bus 是总线级对象（bsp_spi 唯一持有），可挂多颗器件；
+ * s_bus / s_imu 是设备级对象，将来加第二颗只需再 new 一个 lsm6dsv16x_spi_t，
+ * 换一个 cs_pin、共用同一个 s_spi_bus。 */
+GPIO_TypeDef *const k_cs_port = GPIOB;
+constexpr uint16_t  k_cs_pin  = LL_GPIO_PIN_0;
+
+/* 设备级：静态 .bss 存储 + init() 内 placement new，不依赖堆分配。 */
+alignas(lsm6dsv16x_spi_t) uint8_t s_bus_storage[sizeof(lsm6dsv16x_spi_t)]{};
+alignas(lsm6dsv16x_drv_t) uint8_t s_imu_storage[sizeof(lsm6dsv16x_drv_t)]{};
+lsm6dsv16x_spi_t *s_bus = nullptr;
+lsm6dsv16x_drv_t *s_imu = nullptr;
+
+/* 采集侧 1 s 窗口统计（与融合侧各用各的边界，互不影响）。 */
+uint32_t s_cap_us_max  = 0U;
+uint32_t s_cap_us_sum  = 0U;
+uint32_t s_cap_win     = 0U;
+uint32_t s_cap_next_1s = 0U;
+
+} // namespace
+
+pyro::status_t init()
+{
+    /* DWT 用于统计采集/融合单批耗时 */
+    pyro::dwt_drv_t::init(config::kCpuMhz);
+
+    /* 设备 SPI/DMA 传输直接绑定 LL SPI1 + DMA1_Channel1/2。 */
+    if (nullptr == s_bus)
+    {
+        s_bus = new (s_bus_storage) lsm6dsv16x_spi_t(k_cs_port, k_cs_pin, true);
+    }
+    if (nullptr == s_imu)
+    {
+        s_imu = new (s_imu_storage) lsm6dsv16x_drv_t(config::driver_config(), *s_bus);
+    }
+
+    const bool ok = s_imu->init();
+    imu_service_init_result = ok ? 0 : 1;
+    if (!ok)
+    {
+        return pyro::PYRO_ERROR;
+    }
+
+    s_cap_next_1s = HAL_GetTick() + 1000U;
+    return pyro::PYRO_OK;
+}
+
+bool capture_once()
+{
+    const uint32_t t0 = pyro::dwt_drv_t::get_current_ticks();
+    const bool got_samples = (s_imu != nullptr) && s_imu->read();
+    if (got_samples)
+    {
+        ++imu_service_read_ok;
+    }
+
+    /* 采集侧耗时（含两段 DMA 等待，是"采集是否守住 1 ms"的直接口径）。 */
+    const uint32_t us = static_cast<uint32_t>(
+        (pyro::dwt_drv_t::get_current_ticks() - t0) / config::kCpuMhz);
+    if (us > s_cap_us_max) { s_cap_us_max = us; }
+    s_cap_us_sum += us;
+    ++s_cap_win;                 /* 先计数，重置时才不会把本次漏掉 */
+    ++imu_service_cap_rounds;
+
+    const uint32_t now = HAL_GetTick();
+    if (static_cast<int32_t>(now - s_cap_next_1s) >= 0)
+    {
+        s_cap_next_1s += 1000U;
+        imu_service_cap_us_max     = s_cap_us_max;
+        imu_service_cap_us_avg     = (s_cap_win > 0U) ? (s_cap_us_sum / s_cap_win) : 0U;
+        imu_service_cap_stack_free = 0U;
+        s_cap_us_max = 0U;
+        s_cap_us_sum = 0U;
+        s_cap_win    = 0U;
+    }
+    return got_samples;
+}
+
+imu_data_t &data()
+{
+    /* 返回引用，不能返回 nullptr：init 尚未成功时给一个静态空对象。
+     * 消费侧（fusion）此时还没启动，不会真的读到有意义的样本。 */
+    static imu_data_t s_empty{};
+    return (s_imu != nullptr) ? s_imu->read_imu_data() : s_empty;
+}
+
+void release_consumed(uint16_t gyro_count, uint16_t acc_count)
+{
+    if (s_imu == nullptr) { return; }
+    s_imu->assume_gyro_point(gyro_count);
+    s_imu->assume_acc_point(acc_count);
+}
+
+uint32_t cap_rounds()      { return imu_service_cap_rounds; }
+uint32_t cap_us_max()      { return imu_service_cap_us_max; }
+uint32_t cap_us_avg()      { return imu_service_cap_us_avg; }
+uint32_t cap_stack_free()  { return imu_service_cap_stack_free; }
+
+} // namespace capture
+} // namespace imu_module

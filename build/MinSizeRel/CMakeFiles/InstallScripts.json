@@ -1,0 +1,13 @@
+{
+	"InstallScripts" : 
+	[
+		"E:/Software/Develop/Embeded/Pack/lsm6dsv_VQF/IMU_K6U6_LL/build/MinSizeRel/cmake_install.cmake",
+		"E:/Software/Develop/Embeded/Pack/lsm6dsv_VQF/IMU_K6U6_LL/build/MinSizeRel/CubeMX/cmake/stm32cubemx/cmake_install.cmake",
+		"E:/Software/Develop/Embeded/Pack/lsm6dsv_VQF/IMU_K6U6_LL/build/MinSizeRel/third_party/cmake_install.cmake",
+		"E:/Software/Develop/Embeded/Pack/lsm6dsv_VQF/IMU_K6U6_LL/build/MinSizeRel/third_party/CMSIS-DSP/cmake_install.cmake",
+		"E:/Software/Develop/Embeded/Pack/lsm6dsv_VQF/IMU_K6U6_LL/build/MinSizeRel/third_party/CMSIS-DSP/Source/cmake_install.cmake",
+		"E:/Software/Develop/Embeded/Pack/lsm6dsv_VQF/IMU_K6U6_LL/build/MinSizeRel/PYRo/cmake_install.cmake",
+		"E:/Software/Develop/Embeded/Pack/lsm6dsv_VQF/IMU_K6U6_LL/build/MinSizeRel/Module/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
