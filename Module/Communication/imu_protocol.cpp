@@ -87,7 +87,7 @@ payload_t encode_payload(const imu_snapshot_t &snapshot)
         for (uint8_t i = 0U; i < 4U; ++i)
         {
             payload.word[i] = static_cast<int16_t>(
-                round_clamp(snapshot.quat[i] * kQuatScale, -32767, 32767));
+                round_clamp(snapshot.quat[i] * kQuatScale, kRawClampMin, kRawClampMax));
         }
     }
 
@@ -96,7 +96,7 @@ payload_t encode_payload(const imu_snapshot_t &snapshot)
         const float installed = snapshot.accel[pm.inv_idx[i]];
         const float device    = pm.inv_neg[i] ? -installed : installed;
         payload.word[4U + i] = static_cast<int16_t>(
-            round_clamp(device / kAccMps2PerLsb, -32768, 32767));
+            round_clamp(device / kAccMps2PerLsb, kRawClampMin, kRawClampMax));
     }
 
     for (uint8_t i = 0U; i < 3U; ++i)
@@ -104,7 +104,7 @@ payload_t encode_payload(const imu_snapshot_t &snapshot)
         const float installed = snapshot.gyro[pm.inv_idx[i]];
         const float device    = pm.inv_neg[i] ? -installed : installed;
         payload.word[7U + i] = static_cast<int16_t>(
-            round_clamp(device / kGyroRpsPerLsb, -32768, 32767));
+            round_clamp(device / kGyroRpsPerLsb, kRawClampMin, kRawClampMax));
     }
 
     return payload;
@@ -131,11 +131,13 @@ std::size_t finish_uart_packet(std::size_t payload_len, uint8_t *out)
 
 std::size_t encode_uart_frame(const payload_t &payload, uint8_t out[kUartFrameSize])
 {
+    out[4] = static_cast<uint8_t>(payload.seq & 0xFFU);
+    out[5] = static_cast<uint8_t>((payload.seq >> 8U) & 0xFFU);
     for (std::size_t i = 0U; i < 10U; ++i)
     {
         const uint16_t value  = static_cast<uint16_t>(payload.word[i]);
-        out[4U + 2U * i]      = static_cast<uint8_t>(value & 0xFFU);
-        out[4U + 2U * i + 1U] = static_cast<uint8_t>((value >> 8U) & 0xFFU);
+        out[6U + 2U * i]      = static_cast<uint8_t>(value & 0xFFU);
+        out[6U + 2U * i + 1U] = static_cast<uint8_t>((value >> 8U) & 0xFFU);
     }
     return finish_uart_packet(kPayloadSize, out);
 }
@@ -165,16 +167,16 @@ void encode_can_frames(uint8_t node_id, const payload_t &payload,
 
     for (uint8_t frame = 0U; frame < 2U; ++frame)
     {
-        out[frame + 1U].id = base + frame + 1U;
+        out[frame + 1U].id      = base + frame + 1U;
+        out[frame + 1U].data[0] = static_cast<uint8_t>(payload.seq & 0xFFU);
+        out[frame + 1U].data[1] = static_cast<uint8_t>((payload.seq >> 8U) & 0xFFU);
         for (uint8_t axis = 0U; axis < 3U; ++axis)
         {
             const uint16_t value =
                 static_cast<uint16_t>(payload.word[4U + 3U * frame + axis]);
-            out[frame + 1U].data[2U * axis]      = static_cast<uint8_t>(value & 0xFFU);
-            out[frame + 1U].data[2U * axis + 1U] = static_cast<uint8_t>((value >> 8U) & 0xFFU);
+            out[frame + 1U].data[2U + 2U * axis]      = static_cast<uint8_t>(value & 0xFFU);
+            out[frame + 1U].data[2U + 2U * axis + 1U] = static_cast<uint8_t>((value >> 8U) & 0xFFU);
         }
-        out[frame + 1U].data[6] = 0U;
-        out[frame + 1U].data[7] = 0U;
     }
 }
 

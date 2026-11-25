@@ -61,9 +61,12 @@ uint8_t                 s_can_resp_buf[protocol::kUartCmdPayloadSize]{};
 bool                    s_can_pending_resp = false;
 uint8_t                 s_can_pending_mask = 0U;
 
-protocol::report_mode_t s_report_mode    = protocol::report_mode_t::active;
-uint16_t                s_report_rate_hz = config::kDefaultReportRateHz;
-uint32_t                s_mode_seq       = 0U;
+protocol::report_mode_t s_report_mode     = protocol::report_mode_t::active;
+uint16_t                s_report_rate_hz  = config::kDefaultReportRateHz;
+uint8_t                 s_can_active_mask = protocol::kCanMaskAll;
+uint32_t                s_mode_seq        = 0U;
+uint16_t                s_uart_tx_seq    = 0U;
+uint16_t                s_can_tx_seq     = 0U;
 bool                    s_initialized    = false;
 
 void uart_dma_clear_tx_flags()
@@ -108,7 +111,9 @@ bool send_uart_measure_now(const protocol::payload_t &payload)
     {
         return false;
     }
-    (void)protocol::encode_uart_frame(payload, s_uart_frame);
+    protocol::payload_t pkt = payload;
+    pkt.seq                 = s_uart_tx_seq++;
+    (void)protocol::encode_uart_frame(pkt, s_uart_frame);
     for (std::size_t i = 0U; i < protocol::kUartFrameSize; ++i)
     {
         imu_pub_uart_last[i] = s_uart_frame[i];
@@ -160,8 +165,10 @@ bool send_can_measure_now(const protocol::payload_t &payload, uint8_t mask)
         return false;
     }
 
+    protocol::payload_t pkt = payload;
+    pkt.seq                 = s_can_tx_seq;
     protocol::can_frame_t frames[protocol::kCanFrameCount];
-    protocol::encode_can_frames(config::kNodeId, payload, frames);
+    protocol::encode_can_frames(config::kNodeId, pkt, frames);
 
     FDCAN_TxHeaderTypeDef hdr = make_can_tx_header(frames[0].id);
     for (std::size_t f = 0U; f < protocol::kCanFrameCount; ++f)
@@ -182,6 +189,10 @@ bool send_can_measure_now(const protocol::payload_t &payload, uint8_t mask)
         }
     }
 
+    if ((mask & (protocol::kCanMaskAcc | protocol::kCanMaskGyro)) != 0U)
+    {
+        ++s_can_tx_seq;
+    }
     imu_pub_can_base = frames[0].id;
     ++imu_pub_frames;
     return true;
@@ -237,15 +248,24 @@ void handle_command(cmd_bus_t bus, const uint8_t cmd[protocol::kUartCmdPayloadSi
         const uint8_t  mode_val = cmd[1];
         const uint16_t rate_val =
             static_cast<uint16_t>(cmd[2]) | (static_cast<uint16_t>(cmd[3]) << 8U);
+        const uint8_t req_mask = (cmd[4] == 0U) ? protocol::kCanMaskAll : cmd[4];
         const bool mode_valid = (mode_val <= static_cast<uint8_t>(protocol::report_mode_t::passive));
         const bool rate_valid = (mode_val == static_cast<uint8_t>(protocol::report_mode_t::passive)) ||
                                 (rate_val <= config::kMaxReportRateHz);
+        const bool mask_valid = (bus == cmd_bus_t::uart) ||
+                                (mode_val == static_cast<uint8_t>(protocol::report_mode_t::passive)) ||
+                                ((req_mask & static_cast<uint8_t>(~protocol::kCanMaskAll)) == 0U);
 
-        if (mode_valid && rate_valid)
+        if (mode_valid && rate_valid && mask_valid)
         {
             s_report_mode = static_cast<protocol::report_mode_t>(mode_val);
             s_report_rate_hz =
                 (s_report_mode == protocol::report_mode_t::active) ? rate_val : 0U;
+            if (bus == cmd_bus_t::can &&
+                s_report_mode == protocol::report_mode_t::active)
+            {
+                s_can_active_mask = req_mask;
+            }
             ++s_mode_seq;
             imu_pub_mode    = static_cast<uint32_t>(s_report_mode);
             imu_pub_rate_hz = s_report_rate_hz;
@@ -262,6 +282,10 @@ void handle_command(cmd_bus_t bus, const uint8_t cmd[protocol::kUartCmdPayloadSi
         resp[2] = static_cast<uint8_t>(s_report_mode);
         resp[4] = static_cast<uint8_t>(ack_rate & 0xFFU);
         resp[5] = static_cast<uint8_t>((ack_rate >> 8U) & 0xFFU);
+        if (bus == cmd_bus_t::can)
+        {
+            resp[6] = (s_report_mode == protocol::report_mode_t::active) ? s_can_active_mask : 0U;
+        }
         dispatch_resp(bus, resp);
         break;
     }
@@ -503,9 +527,12 @@ pyro::status_t init()
 
     protocol::crc16_hw_init();
 
-    s_report_mode    = protocol::report_mode_t::active;
-    s_report_rate_hz = config::kDefaultReportRateHz;
-    s_mode_seq       = 0U;
+    s_report_mode     = protocol::report_mode_t::active;
+    s_report_rate_hz  = config::kDefaultReportRateHz;
+    s_can_active_mask = protocol::kCanMaskAll;
+    s_mode_seq        = 0U;
+    s_uart_tx_seq    = 0U;
+    s_can_tx_seq     = 0U;
     imu_pub_mode     = static_cast<uint32_t>(s_report_mode);
     imu_pub_rate_hz  = s_report_rate_hz;
     imu_pub_direct   = static_cast<uint32_t>(fusion::direct());
@@ -597,7 +624,7 @@ void publish_once()
 
     if (config::kPublishCan)
     {
-        if (!send_can_measure_now(payload, protocol::kCanMaskAll))
+        if (!send_can_measure_now(payload, s_can_active_mask))
         {
             ++imu_pub_can_busy;
         }

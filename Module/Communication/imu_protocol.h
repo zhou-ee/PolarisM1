@@ -16,8 +16,8 @@ namespace imu_module
 namespace protocol
 {
 
-constexpr std::size_t kPayloadSize        = 20U; /* 十个 int16 测量字 */
-constexpr std::size_t kUartFrameSize      = 26U; /* 帧头 2 + 长度 2 + 负载 20 + CRC 2 */
+constexpr std::size_t kPayloadSize        = 22U; /* uint16 seq + 十个 int16 测量字 */
+constexpr std::size_t kUartFrameSize      = 28U; /* 帧头 2 + 长度 2 + 负载 22 + CRC 2 */
 constexpr std::size_t kUartCmdPayloadSize = 8U;  /* 配置/应答统一 8 字节载荷 */
 constexpr std::size_t kUartCmdFrameSize   = 14U; /* 帧头 2 + 长度 2 + 载荷 8 + CRC 2 */
 constexpr uint8_t     kUartSync0          = 0xA5U;
@@ -29,6 +29,9 @@ constexpr uint32_t    kCanCmdRxOffset     = 0x08U;
 constexpr uint32_t    kCanCmdTxOffset     = 0x09U;
 constexpr uint8_t     kNodeIdMax          = 31U;
 constexpr float       kQuatScale          = 32767.0f;
+constexpr float       kRawScale           = 32767.0f;
+constexpr int32_t     kRawClampMin        = -32767;
+constexpr int32_t     kRawClampMax        = 32767;
 
 constexpr uint8_t kCanMaskQuat = 0x01U;
 constexpr uint8_t kCanMaskAcc  = 0x02U;
@@ -43,7 +46,7 @@ enum class report_mode_t : uint8_t
 
 enum class cmd_id_t : uint8_t
 {
-    set_mode   = 0x01U, /* B1=mode(0/1), B2..B3=rate_hz(uint16 LE, 0..1000) */
+    set_mode   = 0x01U, /* B1=mode(0/1), B2..B3=rate_hz(uint16 LE, 0..1000), CAN B4=active_mask(0->0x07) */
     set_direct = 0x02U, /* B1=direct(1..24) */
     req_sample = 0x03U, /* CAN: B1=req_mask(0->0x07, bit0=quat,bit1=acc,bit2=gyro); UART: 返回完整帧 */
 };
@@ -59,13 +62,14 @@ constexpr uint16_t kModuleAccRangeG    = 4U;    /* ±g */
 constexpr uint16_t kModuleGyroRangeDps = 2000U; /* ±°/s */
 
 constexpr float kAccMps2PerLsb =
-    static_cast<float>(kModuleAccRangeG) * 9.80665f / 32768.0f;
+    static_cast<float>(kModuleAccRangeG) * 9.80665f / kRawScale;
 constexpr float kGyroRpsPerLsb =
-    static_cast<float>(kModuleGyroRangeDps) / 32768.0f * 0.0174532925199433f;
+    static_cast<float>(kModuleGyroRangeDps) / kRawScale * 0.0174532925199433f;
 
 struct payload_t
 {
-    int16_t word[10];
+    int16_t  word[10];
+    uint16_t seq;
 };
 
 struct can_frame_t
@@ -80,10 +84,10 @@ void crc16_hw_init();
 /** 使用硬件 CRC 寄存器计算 CRC-16（与原 pyro_crc 查表结果逐字节一致）。 */
 uint16_t crc16_hw(const uint8_t *data, std::size_t len);
 
-/** 由融合快照生成 20 字节公共测量负载（十个 int16）。 */
+/** 由融合快照生成 22 字节公共测量负载（十个 int16 测量字，seq 由发送侧填充）。 */
 payload_t encode_payload(const imu_snapshot_t &snapshot);
 
-/** 生成完整 26 字节 UART 测量帧（帧尾追加小端硬件 CRC-16）。 */
+/** 生成完整 28 字节 UART 测量帧（帧尾追加小端硬件 CRC-16）。 */
 std::size_t encode_uart_frame(const payload_t &payload, uint8_t out[kUartFrameSize]);
 
 /** 生成完整 14 字节 UART 指令/应答帧（帧尾追加小端硬件 CRC-16）。 */
