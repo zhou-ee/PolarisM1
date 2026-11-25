@@ -67,6 +67,16 @@ uint32_t can_base_id(uint8_t node_id)
     return kCanBaseId + static_cast<uint32_t>(node) * kCanIdStep;
 }
 
+uint32_t can_cmd_rx_id(uint8_t node_id)
+{
+    return can_base_id(node_id) + kCanCmdRxOffset;
+}
+
+uint32_t can_cmd_tx_id(uint8_t node_id)
+{
+    return can_base_id(node_id) + kCanCmdTxOffset;
+}
+
 payload_t encode_payload(const imu_snapshot_t &snapshot)
 {
     payload_t payload{};
@@ -100,23 +110,44 @@ payload_t encode_payload(const imu_snapshot_t &snapshot)
     return payload;
 }
 
-std::size_t encode_uart_frame(const payload_t &payload, uint8_t out[kUartFrameSize])
+namespace
+{
+
+std::size_t finish_uart_packet(std::size_t payload_len, uint8_t *out)
 {
     out[0] = kUartSync0;
     out[1] = kUartSync1;
-    out[2] = static_cast<uint8_t>(kPayloadSize & 0xFFU);
-    out[3] = static_cast<uint8_t>((kPayloadSize >> 8U) & 0xFFU);
+    out[2] = static_cast<uint8_t>(payload_len & 0xFFU);
+    out[3] = static_cast<uint8_t>((payload_len >> 8U) & 0xFFU);
+
+    const std::size_t crc_offset = 4U + payload_len;
+    const uint16_t    crc        = crc16_hw(out, crc_offset);
+    out[crc_offset]              = static_cast<uint8_t>(crc & 0xFFU);
+    out[crc_offset + 1U]         = static_cast<uint8_t>((crc >> 8U) & 0xFFU);
+    return crc_offset + 2U;
+}
+
+} // namespace
+
+std::size_t encode_uart_frame(const payload_t &payload, uint8_t out[kUartFrameSize])
+{
     for (std::size_t i = 0U; i < 10U; ++i)
     {
         const uint16_t value  = static_cast<uint16_t>(payload.word[i]);
         out[4U + 2U * i]      = static_cast<uint8_t>(value & 0xFFU);
         out[4U + 2U * i + 1U] = static_cast<uint8_t>((value >> 8U) & 0xFFU);
     }
+    return finish_uart_packet(kPayloadSize, out);
+}
 
-    const uint16_t crc = crc16_hw(out, kUartFrameSize - 2U);
-    out[24]            = static_cast<uint8_t>(crc & 0xFFU);
-    out[25]            = static_cast<uint8_t>((crc >> 8U) & 0xFFU);
-    return kUartFrameSize;
+std::size_t encode_uart_cmd_frame(const uint8_t cmd[kUartCmdPayloadSize],
+                                  uint8_t out[kUartCmdFrameSize])
+{
+    for (std::size_t i = 0U; i < kUartCmdPayloadSize; ++i)
+    {
+        out[4U + i] = cmd[i];
+    }
+    return finish_uart_packet(kUartCmdPayloadSize, out);
 }
 
 void encode_can_frames(uint8_t node_id, const payload_t &payload,

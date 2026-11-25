@@ -18,6 +18,7 @@
 
 #include <cstdint>
 
+#include "imu_mount.h"
 #include "pyro_core_def.h"
 
 namespace imu_module
@@ -50,7 +51,7 @@ struct imu_snapshot_t
     bool     rest;           /**< 当前判定为静止 */
     bool     valid;          /**< 可信重力方向已建立；false 时 quat 无意义 */
     bool     heading_zeroed; /**< yaw 零点已建立；false 时 yaw 无产品含义 */
-    uint8_t  heading_quality;/**< 0=未建立 1=静止且零偏收敛 2=超时兜底 */
+    uint8_t  heading_quality;/**< 0=未建立 1=静止且零偏收敛时建零 2=重力对齐后即时建零 */
     imu_publish_params_t params;
 };
 
@@ -59,6 +60,10 @@ namespace fusion
 
 /** 算法配置 + 装配参数导出。需先完成 capture::init()（要读解包参数与零偏）。 */
 pyro::status_t init();
+
+/** 运行期切换板级安装方向（DIRECT_1..24），即时生效并刷新快照。 */
+bool set_direct(imu_direct_t direct);
+imu_direct_t direct();
 
 /** 融合一拍：消费 SPSC 环形缓冲 → update → 归一化 → 归零 → 快照。
  *  @retval true  本次产出了新快照（调用方据此唤醒发布任务）

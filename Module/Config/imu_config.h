@@ -50,6 +50,8 @@ constexpr uint8_t  kNodeId        = 1U;    /* 0..31，CAN base_id = 0x300 + id*0
 constexpr bool     kPublishCan    = true;
 constexpr bool     kPublishUart   = true;
 constexpr uint32_t kPublishPeriodMs = 1U;   /* 1 kHz 采集周期 */
+constexpr uint16_t kDefaultReportRateHz = 1000U;
+constexpr uint16_t kMaxReportRateHz     = 1000U;
 constexpr uint32_t kSampleStaleMs    = 20U; /* 任一路没有新样本时的失效期限 */
 
 /* 台架自测：true �?FDCAN1 切到 internal loopback，发布层轮询取回自发的三�?

@@ -76,10 +76,9 @@ namespace
 alignas(pyro::vqf_eskf_t) uint8_t s_vqf_storage[sizeof(pyro::vqf_eskf_t)]{};
 pyro::vqf_eskf_t *s_vqf = nullptr;
 
-/* 装配归一化参数：由 imu_mount.h 的正向表导出，初始化时算一次 */
-float s_m_inv[4]{};
-
-/* 反向封包参数（Mᵀ / Sa / Sg / 静态零偏），随快照一起发布 */
+/* 装配归一化参数：由 imu_mount.h 的正向表导出，支持运行期切换 */
+imu_direct_t         s_direct = k_imu_direct;
+float                s_m_inv[4]{};
 imu_publish_params_t s_publish_params{};
 
 /* 融合侧 1 s 窗口统计（与采集侧各用各的边界，互不影响）。 */
@@ -98,7 +97,6 @@ struct heading_ref_t
     uint8_t quality = 0U;    /**< 0 未建立 / 1 静止收敛 / 2 超时兜底 */
 };
 heading_ref_t s_heading{};
-uint32_t s_heading_started = 0U;
 
 template <typename Sample>
 struct latest_sample_t
@@ -177,39 +175,33 @@ void apply_heading_zero(float q[4], float yaw0)
     q[3] = c * z - s * w;
 }
 
-/* 航向零点门控：三项条件同时成立才建立，另加超时兜底。
- * bias_sigma 是零偏协方差三轴的上界；竖直轴只在静止观测下可观测，
- * 也正是产生 yaw 漂移的那一轴。未收敛就归零，零点会带上累积漂移。 */
+/* 航向零点门控：完成重力对齐后立即将当前安装系 yaw 锁为 0°（无需上电长等静止）。
+ * 后续一旦检测到静止，VQF 仍会自动通过 _correct_rest 收敛陀螺零偏。 */
 void update_heading_zero(float yaw_install, bool initialized, bool rest,
                          float bias_sigma_rps)
 {
-    if (s_heading.zeroed)
+    if (s_heading.zeroed || !initialized)
     {
         return;
     }
-    const bool settled = initialized && rest &&
-                         (bias_sigma_rps < config::kHeadingBiasSigmaRps);
-    const bool fallback = initialized &&
-        (HAL_GetTick() - s_heading_started >= config::kHeadingTimeoutMs);
-    if (settled || fallback)
-    {
-        s_heading.yaw0    = yaw_install;
-        s_heading.zeroed  = true;
-        s_heading.quality = settled ? 1U : 2U;
-    }
+    const bool settled = rest && (bias_sigma_rps < config::kHeadingBiasSigmaRps);
+    s_heading.yaw0     = yaw_install;
+    s_heading.zeroed   = true;
+    s_heading.quality  = settled ? 1U : 2U;
+}
+
+void update_mount_cache(imu_direct_t d)
+{
+    s_direct = d;
+    mount_quat_inverse(d, s_m_inv);
+    mount_inverse_indices(d, s_publish_params.inv_idx, s_publish_params.inv_neg);
 }
 
 } // namespace
 
 pyro::status_t init()
 {
-    /* 装配归一化：正向换系四元数的逆（姿态右乘用） */
-    mount_quat_inverse(k_imu_direct, s_m_inv);
-
-    /* 反向封包参数：由同一张正向表导出逆表，Sa/Sg/b 直接取采集侧的解包参数，
-     * 保证通信层的反向换算与驱动正向换算同源。 */
-    mount_inverse_indices(k_imu_direct, s_publish_params.inv_idx,
-                          s_publish_params.inv_neg);
+    update_mount_cache(s_direct);
     /* 编码系数由协议层按模块量程自行定义（协议自包含），
      * 这里只导出装配方向表——它是产品几何属性，与器件无关。 */
 
@@ -226,7 +218,6 @@ pyro::status_t init()
     }
 
     s_algo_next_1s = HAL_GetTick() + 1000U;
-    s_heading_started = HAL_GetTick();
     return pyro::PYRO_OK;
 }
 
@@ -239,7 +230,6 @@ void reset_fusion(pyro::vqf_eskf_t::state_t &state, reset_reason_t reason)
     s_acc.seen = false;
     s_gyro.seen = false;
     s_heading = {};
-    s_heading_started = HAL_GetTick();
     pyro::status_t result = s_vqf->reset(state.bias, state.bias_sigma);
     if (result != pyro::PYRO_OK)
     {
@@ -274,9 +264,9 @@ void publish_snapshot(const pyro::vqf_eskf_t::state_t &state)
                           last_gyro[1] - state.bias[1],
                           last_gyro[2] - state.bias[2]};
     float bias_inst[3] = {state.bias[0], state.bias[1], state.bias[2]};
-    mount_apply(acc_inst, k_imu_direct);
-    mount_apply(gyro_inst, k_imu_direct);
-    mount_apply(bias_inst, k_imu_direct);
+    mount_apply(acc_inst, s_direct);
+    mount_apply(gyro_inst, s_direct);
+    mount_apply(bias_inst, s_direct);
 
     /* 航向零点：yaw0 取自本拍，因此归零那一拍的输出 yaw 恰为 0 */
     update_heading_zero(quat_yaw_rad(q), state.initialized, state.rest_detected,
@@ -444,6 +434,32 @@ bool process_batch()
     return false;
 }
 } // namespace
+
+bool set_direct(imu_direct_t direct)
+{
+    const uint8_t raw = static_cast<uint8_t>(direct);
+    if (raw < 1U || raw > 24U)
+    {
+        return false;
+    }
+    if (direct != s_direct)
+    {
+        update_mount_cache(direct);
+        s_heading = {};
+        if (s_vqf != nullptr && s_gyro.seen && s_acc.seen)
+        {
+            pyro::vqf_eskf_t::state_t st;
+            s_vqf->get_state(st);
+            publish_snapshot(st);
+        }
+    }
+    return true;
+}
+
+imu_direct_t direct()
+{
+    return s_direct;
+}
 
 bool fuse_once()
 {

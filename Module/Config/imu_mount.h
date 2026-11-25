@@ -10,10 +10,10 @@
  * 归属产品装配层。器件驱动不感知本文件——驱动的输出契约是"器件坐标系的
  * 物理量（单位换算 + 器件零偏已扣除）"，不感知产品如何装配。
  *
- * 为什么映射可以放在输出端：8 种方向均为符号置换矩阵（行列式全为 +1），
- * 而 VQF 内部运算对它不变——逐通道 Butterworth 低通、逐轴零偏限幅、
- * 模长 / NIS 判据都只是换轴与改符号。因此"驱动端逐样本 remap"与"输出端
- * 逐发布 remap"数学等价，只是浮点舍入路径不同。
+ * 为什么映射可以放在输出端：24 种轴向正交方向均为符号置换矩阵（行列式全为 +1，
+ * 即三维立方体旋转群的全部 24 个右手正交朝向），而 VQF 内部运算对它不变——
+ * 逐通道 Butterworth 低通、逐轴零偏限幅、模长 / NIS 判据都只是换轴与改符号。
+ * 因此"驱动端逐样本 remap"与"输出端逐发布 remap"数学等价，只是浮点舍入路径不同。
  *
  * 硬约束：该等价性只在符号置换下成立。若将来支持任意安装角（一般旋转，或
  * 非正交的安装标定矩阵），逐通道低通不再与旋转可交换、逐轴限幅不再旋转
@@ -25,16 +25,41 @@
  * "换轴 + 非对称取反"的方向照搬会算错，须由 mount_indices 导出逆表。
  * ========================================================================== */
 
+/**
+ * 安装方向枚举（共 24 种右手正交朝向，覆盖三维空间全部 90° 轴向摆放）：
+ *   1..4  : 平放正面朝上（+Z_dev 朝 +Z_inst），绕 Z 轴 0° / -90° / 180° / +90°
+ *   5..8  : 平放反面朝上（+Z_dev 朝 -Z_inst），翻面后绕 Z 轴 4 个 90° 朝向
+ *   9..12 : 竖立正面朝前（+Z_dev 朝 +X_inst），按 +Y/-X/-Y/+X 器件轴朝上
+ *  13..16 : 竖立正面朝后（+Z_dev 朝 -X_inst），按 +Y/-X/-Y/+X 器件轴朝上
+ *  17..20 : 竖立正面朝左（+Z_dev 朝 +Y_inst），按 +Y/-X/-Y/+X 器件轴朝上
+ *  21..24 : 竖立正面朝右（+Z_dev 朝 -Y_inst），按 +Y/-X/-Y/+X 器件轴朝上
+ */
 enum class imu_direct_t : uint8_t {
-    NONE     = 0,
-    DIRECT_1 = 1,
-    DIRECT_2 = 2,
-    DIRECT_3 = 3,
-    DIRECT_4 = 4,
-    DIRECT_5 = 5,
-    DIRECT_6 = 6,
-    DIRECT_7 = 7,
-    DIRECT_8 = 8
+    NONE      = 0,
+    DIRECT_1  = 1,   /* (+X, +Y, +Z) 平放正面 */
+    DIRECT_2  = 2,   /* (+Y, -X, +Z) */
+    DIRECT_3  = 3,   /* (-X, -Y, +Z) */
+    DIRECT_4  = 4,   /* (-Y, +X, +Z) */
+    DIRECT_5  = 5,   /* (+X, -Y, -Z) 平放反面 */
+    DIRECT_6  = 6,   /* (-Y, -X, -Z) */
+    DIRECT_7  = 7,   /* (-X, +Y, -Z) */
+    DIRECT_8  = 8,   /* (+Y, +X, -Z) */
+    DIRECT_9  = 9,   /* (+Z, +X, +Y) 前立正面朝 +X */
+    DIRECT_10 = 10,  /* (+Z, +Y, -X) */
+    DIRECT_11 = 11,  /* (+Z, -X, -Y) */
+    DIRECT_12 = 12,  /* (+Z, -Y, +X) */
+    DIRECT_13 = 13,  /* (-Z, -X, +Y) 后立正面朝 -X */
+    DIRECT_14 = 14,  /* (-Z, -Y, -X) */
+    DIRECT_15 = 15,  /* (-Z, +X, -Y) */
+    DIRECT_16 = 16,  /* (-Z, +Y, +X) */
+    DIRECT_17 = 17,  /* (-X, +Z, +Y) 左立正面朝 +Y */
+    DIRECT_18 = 18,  /* (-Y, +Z, -X) */
+    DIRECT_19 = 19,  /* (+X, +Z, -Y) */
+    DIRECT_20 = 20,  /* (+Y, +Z, +X) */
+    DIRECT_21 = 21,  /* (+X, -Z, +Y) 右立正面朝 -Y */
+    DIRECT_22 = 22,  /* (+Y, -Z, -X) */
+    DIRECT_23 = 23,  /* (-X, -Z, -Y) */
+    DIRECT_24 = 24   /* (-Y, -Z, +X) */
 };
 
 /* 产品安装方向：换装配方向只改这一行。 */
@@ -42,24 +67,46 @@ constexpr imu_direct_t k_imu_direct = imu_direct_t::DIRECT_1;
 
 /* 正向映射参数（器件系 → 安装系）：
  *   安装系[i] = neg[i] ? -器件系[idx[i]] : +器件系[idx[i]]
- * 与 PYRo INS 的 DIRECT_1..8 约定一致。本表在工程内唯一。 */
+ * DIRECT_1..8 与 PYRo INS 原约定一致，9..24 补全竖立正反/左右全部 24 向。本表在工程内唯一。 */
 inline void mount_indices(imu_direct_t d, uint8_t idx[3], bool neg[3])
 {
-    idx[0] = 0U; idx[1] = 1U; idx[2] = 2U;
-    neg[0] = false; neg[1] = false; neg[2] = false;
-
-    switch (d) {
-        case imu_direct_t::DIRECT_2: idx[0] = 1U; idx[1] = 0U; neg[1] = true; break;
-        case imu_direct_t::DIRECT_3: neg[0] = true; neg[1] = true; break;
-        case imu_direct_t::DIRECT_4: idx[0] = 1U; idx[1] = 0U; neg[0] = true; break;
-        case imu_direct_t::DIRECT_5: neg[1] = true; neg[2] = true; break;
-        case imu_direct_t::DIRECT_6: idx[0] = 1U; idx[1] = 0U; neg[0] = true; neg[1] = true; neg[2] = true; break;
-        case imu_direct_t::DIRECT_7: neg[0] = true; neg[2] = true; break;
-        case imu_direct_t::DIRECT_8: idx[0] = 1U; idx[1] = 0U; neg[2] = true; break;
-        case imu_direct_t::DIRECT_1:
-        case imu_direct_t::NONE:
-        default: break; /* 单位映射 */
-    }
+    struct entry_t {
+        uint8_t idx[3];
+        uint8_t neg_mask; /* bit0: neg[0], bit1: neg[1], bit2: neg[2] */
+    };
+    static constexpr entry_t kTable[25] = {
+        {{0U, 1U, 2U}, 0x00U}, /* NONE     : (+X, +Y, +Z) */
+        {{0U, 1U, 2U}, 0x00U}, /* DIRECT_1 : (+X, +Y, +Z) */
+        {{1U, 0U, 2U}, 0x02U}, /* DIRECT_2 : (+Y, -X, +Z) */
+        {{0U, 1U, 2U}, 0x03U}, /* DIRECT_3 : (-X, -Y, +Z) */
+        {{1U, 0U, 2U}, 0x01U}, /* DIRECT_4 : (-Y, +X, +Z) */
+        {{0U, 1U, 2U}, 0x06U}, /* DIRECT_5 : (+X, -Y, -Z) */
+        {{1U, 0U, 2U}, 0x07U}, /* DIRECT_6 : (-Y, -X, -Z) */
+        {{0U, 1U, 2U}, 0x05U}, /* DIRECT_7 : (-X, +Y, -Z) */
+        {{1U, 0U, 2U}, 0x04U}, /* DIRECT_8 : (+Y, +X, -Z) */
+        {{2U, 0U, 1U}, 0x00U}, /* DIRECT_9 : (+Z, +X, +Y) */
+        {{2U, 1U, 0U}, 0x04U}, /* DIRECT_10: (+Z, +Y, -X) */
+        {{2U, 0U, 1U}, 0x06U}, /* DIRECT_11: (+Z, -X, -Y) */
+        {{2U, 1U, 0U}, 0x02U}, /* DIRECT_12: (+Z, -Y, +X) */
+        {{2U, 0U, 1U}, 0x03U}, /* DIRECT_13: (-Z, -X, +Y) */
+        {{2U, 1U, 0U}, 0x07U}, /* DIRECT_14: (-Z, -Y, -X) */
+        {{2U, 0U, 1U}, 0x05U}, /* DIRECT_15: (-Z, +X, -Y) */
+        {{2U, 1U, 0U}, 0x01U}, /* DIRECT_16: (-Z, +Y, +X) */
+        {{0U, 2U, 1U}, 0x01U}, /* DIRECT_17: (-X, +Z, +Y) */
+        {{1U, 2U, 0U}, 0x05U}, /* DIRECT_18: (-Y, +Z, -X) */
+        {{0U, 2U, 1U}, 0x04U}, /* DIRECT_19: (+X, +Z, -Y) */
+        {{1U, 2U, 0U}, 0x00U}, /* DIRECT_20: (+Y, +Z, +X) */
+        {{0U, 2U, 1U}, 0x02U}, /* DIRECT_21: (+X, -Z, +Y) */
+        {{1U, 2U, 0U}, 0x06U}, /* DIRECT_22: (+Y, -Z, -X) */
+        {{0U, 2U, 1U}, 0x07U}, /* DIRECT_23: (-X, -Z, -Y) */
+        {{1U, 2U, 0U}, 0x03U}, /* DIRECT_24: (-Y, -Z, +X) */
+    };
+    const uint8_t raw = static_cast<uint8_t>(d);
+    const entry_t &e  = (raw <= 24U) ? kTable[raw] : kTable[0];
+    idx[0] = e.idx[0]; idx[1] = e.idx[1]; idx[2] = e.idx[2];
+    neg[0] = (e.neg_mask & 0x01U) != 0U;
+    neg[1] = (e.neg_mask & 0x02U) != 0U;
+    neg[2] = (e.neg_mask & 0x04U) != 0U;
 }
 
 /* 向量换系（热路径）：就地转成安装系。 */

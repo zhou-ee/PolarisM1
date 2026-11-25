@@ -32,6 +32,8 @@ volatile bool s_algo_due       = false;
 bool          s_pub_due        = false;
 uint32_t      s_tick_div       = 0U;
 uint32_t      s_last_algo_tick = 0U;
+uint32_t      s_last_mode_seq  = 0U;
+uint16_t      s_rate_accum     = 0U;
 
 int start_ins()
 {
@@ -130,12 +132,39 @@ extern "C" void imu_module_poll(void)
         s_last_algo_tick = HAL_GetTick();
         if (fusion::fuse_once())
         {
-            s_pub_due = true;
+            const uint32_t cur_seq = publisher::mode_seq();
+            if (cur_seq != s_last_mode_seq)
+            {
+                s_last_mode_seq = cur_seq;
+                s_rate_accum    = 0U;
+            }
+            if (publisher::report_mode() == protocol::report_mode_t::active)
+            {
+                const uint16_t rate = publisher::report_rate_hz();
+                if (rate >= config::kMaxReportRateHz)
+                {
+                    s_rate_accum = 0U;
+                    s_pub_due    = true;
+                }
+                else if (rate > 0U)
+                {
+                    s_rate_accum = static_cast<uint16_t>(s_rate_accum + rate);
+                    if (s_rate_accum >= config::kMaxReportRateHz)
+                    {
+                        s_rate_accum = static_cast<uint16_t>(s_rate_accum - config::kMaxReportRateHz);
+                        s_pub_due    = true;
+                    }
+                }
+            }
         }
     }
     else if (s_pub_due)
     {
         s_pub_due = false;
         publisher::publish_once();
+    }
+    else
+    {
+        publisher::poll();
     }
 }
