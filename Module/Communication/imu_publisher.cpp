@@ -22,9 +22,21 @@ volatile uint32_t imu_pub_uart_busy                                         = 0U
 volatile uint32_t imu_pub_uart_err                                          = 0U;
 volatile uint32_t imu_pub_cmd_rx                                            = 0U;
 volatile uint32_t imu_pub_cmd_err                                           = 0U;
+volatile uint32_t imu_pub_uart_cmd_rx                                       = 0U;
+volatile uint32_t imu_pub_can_cmd_rx                                        = 0U;
+volatile uint32_t imu_pub_req_samples                                       = 0U;
+volatile uint32_t imu_pub_uart_rx_bytes                                     = 0U;
+volatile uint32_t imu_pub_uart_rx_err                                       = 0U;
 volatile uint32_t imu_pub_mode                                              = 0U;
 volatile uint32_t imu_pub_rate_hz                                           = imu_module::config::kDefaultReportRateHz;
+volatile uint32_t imu_pub_can_active_mask                                   = imu_module::protocol::kCanMaskAll;
 volatile uint32_t imu_pub_direct                                            = static_cast<uint32_t>(k_imu_direct);
+volatile uint32_t imu_pub_uart_seq                                          = 0U;
+volatile uint32_t imu_pub_can_seq                                           = 0U;
+volatile uint32_t imu_pub_last_cmd_bus                                      = 0U;
+volatile uint32_t imu_pub_last_cmd_status                                   = 0U;
+volatile uint8_t  imu_pub_last_cmd[imu_module::protocol::kUartCmdPayloadSize]  = {};
+volatile uint8_t  imu_pub_last_resp[imu_module::protocol::kUartCmdPayloadSize] = {};
 volatile uint32_t imu_pub_snapshot_seq                                      = 0U;
 volatile uint8_t  imu_pub_uart_last[imu_module::protocol::kUartFrameSize]   = {};
 volatile uint32_t imu_pub_can_base                                          = 0U;
@@ -113,6 +125,7 @@ bool send_uart_measure_now(const protocol::payload_t &payload)
     }
     protocol::payload_t pkt = payload;
     pkt.seq                 = s_uart_tx_seq++;
+    imu_pub_uart_seq        = s_uart_tx_seq;
     (void)protocol::encode_uart_frame(pkt, s_uart_frame);
     for (std::size_t i = 0U; i < protocol::kUartFrameSize; ++i)
     {
@@ -192,6 +205,7 @@ bool send_can_measure_now(const protocol::payload_t &payload, uint8_t mask)
     if ((mask & (protocol::kCanMaskAcc | protocol::kCanMaskGyro)) != 0U)
     {
         ++s_can_tx_seq;
+        imu_pub_can_seq = s_can_tx_seq;
     }
     imu_pub_can_base = frames[0].id;
     ++imu_pub_frames;
@@ -217,6 +231,11 @@ bool send_can_resp_now(const uint8_t resp[protocol::kUartCmdPayloadSize])
 
 void dispatch_resp(cmd_bus_t bus, const uint8_t resp[protocol::kUartCmdPayloadSize])
 {
+    imu_pub_last_cmd_status = resp[1];
+    for (std::size_t i = 0U; i < protocol::kUartCmdPayloadSize; ++i)
+    {
+        imu_pub_last_resp[i] = resp[i];
+    }
     if (bus == cmd_bus_t::uart)
     {
         if (config::kPublishUart)
@@ -236,6 +255,19 @@ void dispatch_resp(cmd_bus_t bus, const uint8_t resp[protocol::kUartCmdPayloadSi
 void handle_command(cmd_bus_t bus, const uint8_t cmd[protocol::kUartCmdPayloadSize])
 {
     ++imu_pub_cmd_rx;
+    if (bus == cmd_bus_t::uart)
+    {
+        ++imu_pub_uart_cmd_rx;
+    }
+    else
+    {
+        ++imu_pub_can_cmd_rx;
+    }
+    imu_pub_last_cmd_bus = static_cast<uint32_t>(bus);
+    for (std::size_t i = 0U; i < protocol::kUartCmdPayloadSize; ++i)
+    {
+        imu_pub_last_cmd[i] = cmd[i];
+    }
 
     const uint8_t raw_cmd = cmd[0];
     uint8_t       resp[protocol::kUartCmdPayloadSize]{};
@@ -267,9 +299,10 @@ void handle_command(cmd_bus_t bus, const uint8_t cmd[protocol::kUartCmdPayloadSi
                 s_can_active_mask = req_mask;
             }
             ++s_mode_seq;
-            imu_pub_mode    = static_cast<uint32_t>(s_report_mode);
-            imu_pub_rate_hz = s_report_rate_hz;
-            resp[1]         = static_cast<uint8_t>(protocol::cmd_status_t::ok);
+            imu_pub_mode            = static_cast<uint32_t>(s_report_mode);
+            imu_pub_rate_hz         = s_report_rate_hz;
+            imu_pub_can_active_mask = s_can_active_mask;
+            resp[1]                 = static_cast<uint8_t>(protocol::cmd_status_t::ok);
         }
         else
         {
@@ -307,8 +340,10 @@ void handle_command(cmd_bus_t bus, const uint8_t cmd[protocol::kUartCmdPayloadSi
 
     case protocol::cmd_id_t::req_sample:
     {
+        ++imu_pub_req_samples;
         if (bus == cmd_bus_t::uart)
         {
+            imu_pub_last_cmd_status = 0U;
             if (config::kPublishUart)
             {
                 const imu_snapshot_t    snapshot = fusion::snapshot();
@@ -336,6 +371,7 @@ void handle_command(cmd_bus_t bus, const uint8_t cmd[protocol::kUartCmdPayloadSi
             }
             else if (config::kPublishCan)
             {
+                imu_pub_last_cmd_status = 0U;
                 const imu_snapshot_t    snapshot = fusion::snapshot();
                 const protocol::payload_t payload = protocol::encode_payload(snapshot);
                 imu_pub_snapshot_seq              = snapshot.sequence;
@@ -438,6 +474,7 @@ void poll_uart_rx()
     const uint32_t err_flags = USART1->ISR & (USART_ISR_ORE | USART_ISR_FE | USART_ISR_NE | USART_ISR_PE);
     if (err_flags != 0U)
     {
+        ++imu_pub_uart_rx_err;
         USART1->ICR = USART_ICR_ORECF | USART_ICR_FECF | USART_ICR_NECF | USART_ICR_PECF;
     }
 
@@ -447,6 +484,7 @@ void poll_uart_rx()
     {
         const uint8_t b = s_uart_rx_buf[s_uart_rx_tail];
         s_uart_rx_tail  = (s_uart_rx_tail + 1U) & (kUartRxBufSize - 1U);
+        ++imu_pub_uart_rx_bytes;
         feed_uart_rx_byte(b);
     }
 }
@@ -533,9 +571,12 @@ pyro::status_t init()
     s_mode_seq        = 0U;
     s_uart_tx_seq    = 0U;
     s_can_tx_seq     = 0U;
-    imu_pub_mode     = static_cast<uint32_t>(s_report_mode);
-    imu_pub_rate_hz  = s_report_rate_hz;
-    imu_pub_direct   = static_cast<uint32_t>(fusion::direct());
+    imu_pub_mode            = static_cast<uint32_t>(s_report_mode);
+    imu_pub_rate_hz         = s_report_rate_hz;
+    imu_pub_can_active_mask = s_can_active_mask;
+    imu_pub_direct          = static_cast<uint32_t>(fusion::direct());
+    imu_pub_uart_seq        = s_uart_tx_seq;
+    imu_pub_can_seq         = s_can_tx_seq;
 
     if (config::kPublishUart)
     {

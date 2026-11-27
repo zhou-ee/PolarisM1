@@ -91,6 +91,7 @@ extern volatile uint32_t imu_service_invalid_frames;  /* 生成的无效姿态�
 extern volatile uint32_t imu_service_snapshot_valid;
 extern volatile uint32_t imu_service_vqf_warn;        /* 算法 WARNING 次数 */
 extern volatile int32_t  imu_service_vqf_status;      /* 最近一次 update 返回值 */
+extern volatile uint32_t imu_service_vqf_err_stage;   /* 最近一次 VQF 错误阶段码 */
 extern volatile uint32_t imu_service_vqf_us_max;      /* 单批融合峰值耗时，µs */
 extern volatile uint32_t imu_service_vqf_us_avg;      /* 单批融合平均耗时，µs */
 extern volatile uint32_t imu_service_loop_us_avg;     /* 融合整拍平均耗时，µs */
@@ -114,7 +115,8 @@ extern volatile float    imu_service_rest_gyr_lp[3];  /* 低通后的静止参�
 extern volatile float    imu_service_rest_acc_lp[3];  /* 低通后的静止参考加速度 */
 
 extern volatile uint32_t imu_service_heading_zeroed;  /* 1=yaw 零点已建立 */
-extern volatile uint32_t imu_service_heading_quality; /* 0/1/2 */
+extern volatile uint32_t imu_service_heading_quality; /* 0=未建 1=静止收敛 2=即时建零 */
+extern volatile float    imu_service_heading_yaw0;    /* 锁存的航向零点基准，° */
 extern volatile float    imu_service_acc_confidence;  /* 加速度可信度，0..1 */
 extern volatile float    imu_service_acc_nis;         /* 最近两维倾斜观测 NIS */
 extern volatile uint32_t imu_service_acc_rejected;    /* 1=最近加速度受门控 */

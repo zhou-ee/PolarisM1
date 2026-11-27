@@ -19,7 +19,11 @@
 #include "main.h"
 #include "pyro_core_def.h"
 
-volatile int32_t imu_module_init_result = 1;
+volatile int32_t  imu_module_init_result   = 1;
+volatile uint32_t imu_module_tick_count    = 0U;
+volatile uint32_t imu_module_tick_overrun  = 0U;
+volatile uint32_t imu_module_poll_count    = 0U;
+volatile uint32_t imu_module_pub_due_count = 0U;
 
 namespace imu_module
 {
@@ -102,7 +106,12 @@ extern "C" void imu_module_tick_isr(void)
     if (++s_tick_div >= config::kPublishPeriodMs)
     {
         s_tick_div = 0U;
-        s_cap_due  = true;
+        ++imu_module_tick_count;
+        if (s_cap_due)
+        {
+            ++imu_module_tick_overrun;
+        }
+        s_cap_due = true;
     }
 }
 
@@ -114,6 +123,7 @@ extern "C" void imu_module_poll(void)
     {
         return;
     }
+    ++imu_module_poll_count;
 
     if (s_cap_due)
     {
@@ -161,6 +171,7 @@ extern "C" void imu_module_poll(void)
     else if (s_pub_due)
     {
         s_pub_due = false;
+        ++imu_module_pub_due_count;
         publisher::publish_once();
     }
     else

@@ -41,6 +41,7 @@ volatile uint32_t imu_service_reset_reason    = 0U;
 volatile uint32_t imu_service_invalid_frames  = 0U;
 volatile uint32_t imu_service_snapshot_valid  = 0U;
 volatile int32_t  imu_service_vqf_status      = 0;
+volatile uint32_t imu_service_vqf_err_stage   = 0U;
 volatile uint32_t imu_service_vqf_us_max      = 0U;
 volatile uint32_t imu_service_vqf_us_avg      = 0U;
 volatile uint32_t imu_service_loop_us_avg     = 0U;
@@ -59,6 +60,7 @@ volatile float    imu_service_rest_gyr_lp[3]  = {0.0f, 0.0f, 0.0f};
 volatile float    imu_service_rest_acc_lp[3]  = {0.0f, 0.0f, 0.0f};
 volatile uint32_t imu_service_heading_zeroed  = 0U;
 volatile uint32_t imu_service_heading_quality = 0U;
+volatile float    imu_service_heading_yaw0    = 0.0f;
 volatile float    imu_service_acc_confidence  = 0.0f;
 volatile float    imu_service_acc_nis         = 0.0f;
 volatile uint32_t imu_service_acc_rejected    = 0U;
@@ -336,6 +338,7 @@ void publish_snapshot(const pyro::vqf_eskf_t::state_t &state)
     }
     imu_service_heading_zeroed  = s_heading.zeroed ? 1U : 0U;
     imu_service_heading_quality = s_heading.quality;
+    imu_service_heading_yaw0    = s_heading.yaw0 * (180.0f / pyro::PI);
     imu_service_acc_confidence  = state.acc_confidence;
     imu_service_acc_nis         = state.acc_nis;
     imu_service_acc_rejected    = state.acc_rejected ? 1U : 0U;
@@ -407,6 +410,7 @@ bool process_batch()
 
         ++imu_service_vqf_err;
         const uint32_t stage = pyro::vqf_eskf_t::err_stage;
+        imu_service_vqf_err_stage = stage;
         if (stage == 4U || stage == 6U)
         {
             // 倒退帧已隔离。长间隔后的首帧留给新时间基准。

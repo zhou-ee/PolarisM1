@@ -1,6 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="EmbeddedMonitor">
+    <option name="scopeChannels">
+      <list>
+        <PersistedScopeChannel>
+          <option name="address" value="536875504" />
+          <option name="encoding" value="float" />
+          <option name="expression" value="imu_service_gyro_rps[0]" />
+          <option name="format" value="F32" />
+          <option name="name" value="imu_service_gyro_rps[0]" />
+        </PersistedScopeChannel>
+        <PersistedScopeChannel>
+          <option name="address" value="536875508" />
+          <option name="colorIndex" value="1" />
+          <option name="encoding" value="float" />
+          <option name="expression" value="imu_service_gyro_rps[1]" />
+          <option name="format" value="F32" />
+          <option name="name" value="imu_service_gyro_rps[1]" />
+        </PersistedScopeChannel>
+        <PersistedScopeChannel>
+          <option name="address" value="536875512" />
+          <option name="colorIndex" value="2" />
+          <option name="encoding" value="float" />
+          <option name="expression" value="imu_service_gyro_rps[2]" />
+          <option name="format" value="F32" />
+          <option name="name" value="imu_service_gyro_rps[2]" />
+        </PersistedScopeChannel>
+      </list>
+    </option>
     <option name="watchItems">
       <list>
         <PersistedWatchItem>
@@ -14,6 +41,9 @@
         </PersistedWatchItem>
         <PersistedWatchItem>
           <option name="expr" value="imu_service_accel_mps2" />
+        </PersistedWatchItem>
+        <PersistedWatchItem>
+          <option name="expr" value="imu_service_gyro_rps" />
         </PersistedWatchItem>
       </list>
     </option>

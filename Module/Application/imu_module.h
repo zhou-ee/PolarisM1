@@ -55,8 +55,12 @@ void imu_module_tick_isr(void);
 /** 主循环轮询入口（按标志位优先级依次调度采集、融合与发布）。 */
 void imu_module_poll(void);
 
-/** 供调试器观察启动结果；1 表示尚未完成初始化。 */
-extern volatile int32_t imu_module_init_result;
+/** 供调试器观察启动与主循环调度状态；init_result == 1 表示尚未完成初始化。 */
+extern volatile int32_t  imu_module_init_result;
+extern volatile uint32_t imu_module_tick_count;
+extern volatile uint32_t imu_module_tick_overrun;
+extern volatile uint32_t imu_module_poll_count;
+extern volatile uint32_t imu_module_pub_due_count;
 
 #ifdef __cplusplus
 }
